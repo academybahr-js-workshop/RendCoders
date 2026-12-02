@@ -1,0 +1,84 @@
+.auth-layout {
+    width: 100%;
+    height: 100vh;
+    background: url(../../assets/photos/auth-bg-image.png);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    direction: rtl;
+}
+
+.auth-layout-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.81);
+}
+
+.auth-pages-form-controller {
+    width: 450px;
+    height: auto;
+    padding: 20px;
+    padding-block: 30px;
+    box-sizing: border-box;
+    background: white;
+    border-radius: 20px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.auth-pages-logo-control {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-pages-title-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+
+.auth-pages-title {
+    font-family: samimBold;
+    margin: 0;
+}
+
+.auth-pages-subtitle {
+    margin: 0;
+    color: #4C4C4C;
+}
+
+.auth-layout-form-control {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.auth-layout-form-control>p {
+
+    /* font-size: 17px; */
+}
+
+.auth-layout-bottom-item-control {
+    display: flex;
+    justify-content: center;
+}
+
+.auth-layout-bottom-right-text, .auth-layout-bottom-left-text {
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.auth-layout-bottom-right-text {
+    font-weight: 400;
+    color: #4C4C4C;
+}

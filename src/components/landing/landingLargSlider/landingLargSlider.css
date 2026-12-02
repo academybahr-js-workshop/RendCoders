@@ -1,0 +1,25 @@
+.landing-larg-slider{
+width: 100%;
+overflow: hidden;
+position: relative;
+
+}
+.landing-larg-slider-right-btn{
+
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    position: absolute;
+    top: 700px;
+      left: 1050px;
+    z-index: 100;
+}
+.landing-larg-slider-left-btn{
+     width: 30px;
+    height: 30px;
+    background: transparent;
+    position: absolute;
+    top: 700px;
+    left: 1100px;
+    z-index: 100;
+}

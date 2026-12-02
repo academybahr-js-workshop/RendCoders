@@ -1,0 +1,13 @@
+.main-pages-container{
+
+width: 100%;
+display: flex;
+justify-content: center;
+
+}
+.main-pages-holder{
+width: 90%;
+/* background: black; */
+
+
+}

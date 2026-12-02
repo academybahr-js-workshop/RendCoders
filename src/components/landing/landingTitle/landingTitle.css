@@ -1,0 +1,22 @@
+.landing-title{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.landing-title-right{
+    /* width: 10%; */
+    font-size: 20px;
+}
+.landing-title-border{
+border-top: 1px solid #787575ab;
+border-radius: 2px;
+width: 82%;
+position: relative;
+top:28px
+
+}
+.landing-title-left{
+font-size: 15px;
+
+}

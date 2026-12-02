@@ -1,0 +1,25 @@
+.custom-input {
+  display: flex;
+    align-items: center;
+    border: 1px solid black;
+    background: white;
+    border-radius: 20px;
+    padding-inline: 12px;
+    padding-block: 3px;
+    box-sizing: border-box;
+    
+}
+
+.custom-input > input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+.custom-input> img{
+
+    width: 20px;
+    height: 20px;
+    
+}

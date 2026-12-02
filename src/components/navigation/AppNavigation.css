@@ -1,0 +1,14 @@
+
+.app-navigation{
+    display: flex;
+    align-items: center;
+    gap: 5px;   
+}
+
+.app-navigation>span{
+    font-size: 17px;
+    font-weight: 500px;
+    font-family: sans-serif;
+    cursor: pointer;
+
+}

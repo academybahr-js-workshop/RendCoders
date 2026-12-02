@@ -1,0 +1,19 @@
+.logo {
+    outline: none;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo-image {
+    width: 23px;
+    height: 23px;
+}
+
+.logo-text {
+    color: orange;
+    font-size: 17px;
+    font-weight: 600;
+}
