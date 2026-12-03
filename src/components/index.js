@@ -10,7 +10,7 @@ import { landingBanerSlider } from "./landing/landingBanerSlider/landingBanerSli
 import { landingTitle } from "./landing/landingTitle/landingTitle.js"
 import { creatProductCard } from "./creatProductCard/creatProductCard.js"
 import { landingProductSlider } from "./landing/landingProductSlider/landingProductSlider.js"
-
+import { categoriesGrid } from "./landing/categoriesGrid/categoriesGrid.js"
 export{
     AppHeader,
     CustomInput,
@@ -23,5 +23,6 @@ export{
     landingBanerSlider,
     landingTitle,
     creatProductCard,
-    landingProductSlider
+    landingProductSlider,
+    categoriesGrid
 }

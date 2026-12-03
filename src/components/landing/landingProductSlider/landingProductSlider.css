@@ -1,7 +1,35 @@
-.landing-page-mini-slider {
+.landing-page-product-slider{
     width: 100%;
-    height: auto;
+    /* height: 350px; */
     /* border: 1px solid red; */
-    
+    /* display: flex; */
+    position: relative;
+
+}
+.landing-page-product-slider-title{
+width: 100%;
+
+}
+.landing-product-slider-left-btn{
+    background: black;
+    border-radius: 15px;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 400px;
+    right: 670px;
+    margin-top: 30px;
+
+}
+.landing-product-slider-right-btn{
+    background: black;
+    /* background-image: url(../../assets/icons/arrow-right-1.png); */
+    border-radius: 15px;
+    width: 30px;
+    height: 30px;
+    position:absolute;
+    right: 630px;
+    top: 400px;
+    margin-top: 30px;
 
 }

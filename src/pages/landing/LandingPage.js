@@ -1,4 +1,4 @@
-import { creatProductCard, customBtn, landingBanerSlider, landingProductSlider, MainPagesLayout } from "../../components/index.js"
+import { categoriesGrid,landingBanerSlider, MainPagesLayout } from "../../components/index.js"
 import { html } from "../../package/events/index.js"
 
 
@@ -9,7 +9,7 @@ const LandingPage = () => {
             (html`
             <div class="landing-page">
                 ${landingBanerSlider()}
-               ${landingProductSlider()}
+                ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر"})}
                
             </div>
        `)

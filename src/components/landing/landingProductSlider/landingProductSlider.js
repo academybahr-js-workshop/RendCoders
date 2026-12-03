@@ -1,9 +1,10 @@
 import { html } from "../../../package/events/index.js"
-import { creatProductCard } from "../../creatProductCard/creatProductCard.js"
+import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
+
 import { customBtn } from "../../customBtn/customBtn.js"
 import { landingTitle } from "../landingTitle/landingTitle.js"
 
-export const landingProductSlider=()=>{
+export const landingProductSlider=({dataclothes})=>{
     const productjson=[
         {id:1, name:"دورس", pic:"src/assets/images/landingImagesProduct/01.png",price:"3500000تومان"},
         {id:2, name:"شومیز", pic:"src/assets/images/landingImagesProduct/02.png",price:"3500000تومان"},
@@ -18,13 +19,29 @@ export const landingProductSlider=()=>{
 
 return(html`
     
-     <div class="landing-page-mini-slider">
-                ${landingTitle({ rightTitle: "پرفروش ترین ها", leftTitle: "مشاهده بیشتر" })}
-                <div class="products">
-                ${productjson.map(item=>creatProductCard(item)).join("")}
+     <div class="landing-page-product-slider">
+               
+                    <button class="landing-product-slider-right-btn"><</button>
+                    <button class="landing-product-slider-left-btn">></button>
+                    ${AppSlider({
+                       sliderName:"landing-product-slider",
+                       children:dataclothes.map((item)=>{
+                           return AppSliderItem({
+                                children: `<img src="${item.pic}"/>`, 
+                                cardWidth:"320px", 
+                                cardHeight:"350px"      
+                            })
+                       }).join(""),
+                       leftBtnClass: "landing-product-slider-left-btn",
+                       rightBtnClass: "landing-product-slider-right-btn",
+                       viewGap: 10,
+                       moveNumber: 30,
+                       itemLength: 8,
+                       posChar: "%"     
+                    })}
+                
                 </div>
-                ${customBtn({type:"submit",classname:"btn-slider-right", onclick:()=>{}})}
-                ${customBtn({type:"submit",classname:"btn-slider-left", onclick:()=>{}})}
+              
                 </div>
     
     
@@ -32,3 +49,7 @@ return(html`
 
 
 }
+// ${landingTitle({ rightTitle:rightText , leftTitle:leftText  })}
+
+//${customBtn({type:"submit",classname:"btn-slider-right", onclick:()=>{}})}
+//${customBtn({type:"submit",classname:"btn-slider-left", onclick:()=>{}})}
