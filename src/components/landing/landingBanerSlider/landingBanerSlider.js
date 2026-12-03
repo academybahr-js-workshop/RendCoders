@@ -1,7 +1,7 @@
 
 import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
 
-export const landingLargSlider= ()=>{
+export const landingBanerSlider= ()=>{
 
     const largSliderData=[
         {id:1, image:"./src/assets/photos/landing/image-slider/02.png"},

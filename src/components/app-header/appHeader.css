@@ -41,7 +41,7 @@ justify-content: space-between;
 }
 .search-header{
    direction: rtl;
-    width: 30%;
+    width: 35%;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -49,6 +49,8 @@ justify-content: space-between;
 }
 .search-header input{
 background: rgb(227, 224, 221);
+border-radius: 15px;
+font-size: 14px;
 }
 
 

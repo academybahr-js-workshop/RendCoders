@@ -6,8 +6,10 @@ import { Logo } from "./logo/Logo.js"
 import { formik } from "./formik/formik.js"
 import { customBtn } from "./customBtn/customBtn.js"
 import { MainPagesLayout } from "./mainPagesLayout/MainPagesLayout.js"
-import { landingLargSlider } from "./landing/landingLargSlider/landingLargSlider.js"
+import { landingBanerSlider } from "./landing/landingBanerSlider/landingBanerSlider.js"
 import { landingTitle } from "./landing/landingTitle/landingTitle.js"
+import { creatProductCard } from "./creatProductCard/creatProductCard.js"
+import { landingProductSlider } from "./landing/landingProductSlider/landingProductSlider.js"
 
 export{
     AppHeader,
@@ -18,6 +20,8 @@ export{
     formik,
     customBtn,
     MainPagesLayout,
-    landingLargSlider,
-    landingTitle
+    landingBanerSlider,
+    landingTitle,
+    creatProductCard,
+    landingProductSlider
 }

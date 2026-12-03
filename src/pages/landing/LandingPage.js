@@ -1,16 +1,16 @@
-import { landingLargSlider, landingTitle, MainPagesLayout } from "../../components/index.js"
+import { creatProductCard, customBtn, landingBanerSlider, landingProductSlider, MainPagesLayout } from "../../components/index.js"
+import { html } from "../../package/events/index.js"
 
 
 const LandingPage = () => {
-
+ 
     return (MainPagesLayout({
         children:
-            (`
+            (html`
             <div class="landing-page">
-                ${landingLargSlider()}
-                <div class="landing-page-mini-slider">
-                ${landingTitle({ rightTitle: "پرفروش ترین ها", leftTitle: "مشاهده بیشتر" })}
-                </div>
+                ${landingBanerSlider()}
+               ${landingProductSlider()}
+               
             </div>
        `)
     }))

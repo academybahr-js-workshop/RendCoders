@@ -29,7 +29,7 @@ return(html`
     
                  }).join("")
                   }
-                  ${customBtn({type:"submit",styleBtn:"true",text:buttonText, onclick:()=>{}})}
+                  ${customBtn({type:"submit",classname:"btn-active",text:buttonText, onclick:()=>{}})}
      
       </form>
     `)
