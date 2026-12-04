@@ -7,7 +7,7 @@ export const categoriesGrid=({righttitle,lefttitle,jsonData})=>{
     return(`
         <div class="categoriesGrid-landing">
         ${landingTitle({rightTitle:righttitle,leftTitle:lefttitle})}
-        ${landingProductSlider({dataclothes:jsonData})}
+        ${landingProductSlider({dataBase:jsonData})}
 
         </div>
 

@@ -2,7 +2,11 @@ import { useState } from "../state/index.js"
 
 export const AppSliderItem = ({children, cardWidth,cardHeight}) => {
     return (`
-        <div class="app-slider-item" style="width: ${cardWidth}; height:${cardHeight}">${children}</div>
+        <div class="app-slider-item" style="width: ${cardWidth}; height:${cardHeight}">
+        ${children}
+        
+        
+        </div>
     `)
 }
 

@@ -11,6 +11,10 @@ import { landingTitle } from "./landing/landingTitle/landingTitle.js"
 import { creatProductCard } from "./creatProductCard/creatProductCard.js"
 import { landingProductSlider } from "./landing/landingProductSlider/landingProductSlider.js"
 import { categoriesGrid } from "./landing/categoriesGrid/categoriesGrid.js"
+import { productjsonBestSellers } from "./Database/productjson.js"
+import { productjsonNew } from "./Database/productjson.js"
+
+
 export{
     AppHeader,
     CustomInput,
@@ -24,5 +28,7 @@ export{
     landingTitle,
     creatProductCard,
     landingProductSlider,
-    categoriesGrid
+    categoriesGrid,
+    productjsonBestSellers,
+    productjsonNew
 }
