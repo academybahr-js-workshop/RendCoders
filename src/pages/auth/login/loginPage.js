@@ -8,20 +8,20 @@ import { useNavigation } from "../../../package/router/router.js"
                 {
                     label:"ایمیل یا شماره تماس",
                     containerWidth:"100%",
-                    name:"emaillog",  
+                    name:"email",  
                     placeholder:"ایمیل یا شماره تماس خود را وارد کنید",
                     type:"email",
                     errorMessage:"please enter your email",
                     leftIcon:"./src/assets/icons/email.svg",
-                    rightIcon:"./src/assets/icons/eye.svg",
-                        
+                    rightIcon:"",
+                      
 
                 },
 
                 {
                     label:"رمز عبور",
                     containerWidth:"100%",
-                    name:"passwordlog",  
+                    name:"password",  
                     placeholder:"رمز عبور خود را وارد کنید",
                     type:"password",
                     errorMessage:"please enter your password",

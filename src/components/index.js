@@ -13,6 +13,9 @@ import { landingProductSlider } from "./landing/landingProductSlider/landingProd
 import { categoriesGrid } from "./landing/categoriesGrid/categoriesGrid.js"
 import { productjsonBestSellers } from "./Database/productjson.js"
 import { productjsonNew } from "./Database/productjson.js"
+import { iconComp } from "./IconComp/iconComp.js"
+import { extractFormData } from "./formik/extractFormData.js"
+
 
 
 export{
@@ -30,5 +33,8 @@ export{
     landingProductSlider,
     categoriesGrid,
     productjsonBestSellers,
-    productjsonNew
+    productjsonNew,
+    iconComp,
+    extractFormData
+    
 }

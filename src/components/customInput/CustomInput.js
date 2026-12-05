@@ -1,26 +1,56 @@
 import { html } from "../../package/events/index.js"
 import { useState } from "../../package/state/index.js"
+import { iconComp } from "../index.js"
 
-export const CustomInput = ({containerWidth,type,placeholder,onInput,leftIcon,rightIcon,name,value}) => {
+export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,leftIcon,rightIcon}) =>{
+   const [inputPasswordType,setInputPasswordType]=useState("password")
+   const[showPasswordFlag,setShowPasswordFlag]=useState(false)
+   const[inputValue,setInputValue]=useState(value)
 
-   const[showPasswordFlag,setPasswordFlag]=useState(false)
-    return (
-       html`
+// console.log("showPasswordFlag==>",showPasswordFlag)
+
+   const showPasswordInputData=()=>{
+     setShowPasswordFlag(true)
+     setInputPasswordType("text")
+   }
+   const hidePasswordInputData=()=>{
+     setShowPasswordFlag(false)
+     setInputPasswordType("password")  
+   }
+    return (html`
             <div class="custom-input" style="${containerWidth}">
-               ${leftIcon && leftIcon !="" ? `<img src="${leftIcon}"/>` : ""}
+               ${leftIcon && leftIcon !="" ? iconComp({src:leftIcon,size:20,onClick:()=>{}}) : ""}
                 <input 
-                type=${type} 
-                placeholder="${placeholder} "
+                type="${type=="password" ? inputPasswordType : type}"
+                placeholder="${placeholder}"
                 
-                oninput=${(event)=>{onInput(event.target.value)}} 
-                name=${name}
+                oninput=${(event)=>{
+                setInputValue(event.target.value)  
+                onInput?.(event.target.value)
+                }} 
+                  name="${name}"
+                 value="${inputValue}"
                 />
+
                  ${
                   type=="password" ?
-                  showPasswordFlag ? `<img src="./src/assets/icons/eye.svg" />`: `<img src="./src/assets/icons/eye.svg" />`
+                  showPasswordFlag ? iconComp({
+                     src:"./src/assets/icons/eye-off-line.svg", 
+                     size:20 ,
+                     onClick:()=>{hidePasswordInputData()} 
+                     }): iconComp({
+                        src:"./src/assets/icons/eye.svg",
+                        size:20,
+                        onClick:()=>{showPasswordInputData()}
+                     })
 
                   
-                  : rightIcon && rightIcon!="" ? `<img src="${rightIcon}" />` : ""}
+                  : rightIcon && rightIcon!="" ? 
+                  iconComp({
+                     src:rightIcon, 
+                     size:20,
+                     onClick:()=>{}
+                     }) : ""}
             </div> 
             `)
 }

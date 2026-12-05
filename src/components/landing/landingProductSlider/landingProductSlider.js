@@ -20,10 +20,8 @@ return(html`
                            return AppSliderItem({
                                 children:creatProductCard(item), 
                                 cardWidth:"320px", 
-                                cardHeight:"360px",
-                             
-                               
-                    
+                                cardHeight:"380px",
+                          
                             })
                        }).join(""),
                        leftBtnClass: "landing-product-slider-left-btn",

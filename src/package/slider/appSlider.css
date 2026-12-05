@@ -1,16 +1,19 @@
 .app-slider-container {
     overflow: hidden;
     padding-block: 20px;
+    /* margin-top: 20px; */
+    
 }
 
 .app-slider-item {
     flex-shrink: 0;
     /* border: 1px solid black; */
     /* border-radius: 20px; */
-    /* padding: 3px; */
+    padding-bottom: 13px;
     box-sizing: border-box;
     border-radius: 20px;
     overflow: hidden;
+    /* margin-bottom: 30px; */
 }
 
 .app-slider-gallery {
