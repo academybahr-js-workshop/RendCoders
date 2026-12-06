@@ -1,11 +1,11 @@
 
-// rooting
+// routing
 
 import { creatBrowserRouter, useNavigation } from "./package/router/router.js";
 import { LandingPage, loginPage, rigesterPage } from "./pages/index.js";
 
-// const navigation=useNavigation()
-// navigation("/")
+const navigation=useNavigation()
+navigation("/")
 
 
 creatBrowserRouter([

@@ -2,7 +2,7 @@ import { initEvents } from "../events/index.js"
 import { resetIndexState } from "../state/index.js"
 
 
-let initialRoutData=[ ]
+let initialRoutData=[]
 
 export const getPathName = ()=>{
     let pathName=window.location.hash

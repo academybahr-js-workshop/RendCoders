@@ -18,10 +18,10 @@ export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,
      setInputPasswordType("password")  
    }
     return (html`
-            <div class="custom-input" style="${containerWidth}">
+            <div class="custom-input" style="width: ${containerWidth};">
                ${leftIcon && leftIcon !="" ? iconComp({src:leftIcon,size:20,onClick:()=>{}}) : ""}
                 <input 
-                type="${type=="password" ? inputPasswordType : type}"
+                type="${type == "password" ? inputPasswordType : type}"
                 placeholder="${placeholder}"
                 
                 oninput=${(event)=>{
@@ -33,10 +33,10 @@ export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,
                 />
 
                  ${
-                  type=="password" ?
+                  type == "password" ?
                   showPasswordFlag ? iconComp({
                      src:"./src/assets/icons/eye-off-line.svg", 
-                     size:20 ,
+                     size:20,
                      onClick:()=>{hidePasswordInputData()} 
                      }): iconComp({
                         src:"./src/assets/icons/eye.svg",

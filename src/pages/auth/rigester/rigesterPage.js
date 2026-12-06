@@ -53,10 +53,10 @@ const navigation=useNavigation()
                 }
 
                 ] 
+
 const submitHandler=(formData)=>{
 console.log("formData==>",formData)                 
 }
-
 return(html`
     <div class="rigester-page">
     ${AuthLayout({
@@ -64,7 +64,7 @@ return(html`
             subTitle:"برای شروع، شماره تماس خود را وارد کنید تا حساب شما ساخته شود. ",
             rightText:"حساب کاربری دارید ؟  ",
             leftText:"وارد شوید ",
-            formChildren : formik({inputData:inputData,className:"",buttonText:"ثبت نام" ,onsubmit:(formData)=>{submitHandler(formData)}}) ,
+            formChildren : formik({inputData:inputData,className:"",buttonText:"ثبت نام" ,onsubmit:(formData)=>{submitHandler(formData)}}),
             rightTextonClick:()=>{navigation("/auth/login")},
         }
 

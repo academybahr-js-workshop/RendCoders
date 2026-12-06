@@ -15,6 +15,8 @@ import { productjsonBestSellers } from "./Database/productjson.js"
 import { productjsonNew } from "./Database/productjson.js"
 import { iconComp } from "./IconComp/iconComp.js"
 import { extractFormData } from "./formik/extractFormData.js"
+import { productjsonAll } from "./Database/productjson.js"
+import { productjsonPafer } from "./Database/productjson.js"
 
 
 
@@ -35,6 +37,8 @@ export{
     productjsonBestSellers,
     productjsonNew,
     iconComp,
-    extractFormData
+    extractFormData,
+    productjsonAll,
+    productjsonPafer
     
 }

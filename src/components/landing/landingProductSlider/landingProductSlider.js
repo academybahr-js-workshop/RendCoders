@@ -1,22 +1,37 @@
 import { html } from "../../../package/events/index.js"
 import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
 import { creatProductCard } from "../../creatProductCard/creatProductCard.js"
+import { productjsonAll } from "../../Database/productjson.js"
 
-import { customBtn } from "../../customBtn/customBtn.js"
-import { landingTitle } from "../landingTitle/landingTitle.js"
 
-export const landingProductSlider=({dataBase})=>{
+const filterItems=(jsonList,filtercallback)=>{
+    const results=[];
+    for (let el of jsonList){
+        if(filtercallback(el)){
+            results.push(el);
+        }
+    }
+    return results;
+   }
+   const filterProductList=(filterName)=>{
+    const filtercloth=filterItems(productjsonAll,el => el.category === filterName)
+    return filtercloth
+
+   }
+
+export const landingProductSlider=(slider)=>{
    
-return(html`
+  
+  return(html`
     
      <div class="landing-page-product-slider">
                      <div class="landing-page-product-slider-btn">
-                    <button class="landing-product-slider-right-btn"><</button>
-                    <button class="landing-product-slider-left-btn">></button>
+                    <button class="landing-product-slider-right-btn-${slider}"><</button>
+                    <button class="landing-product-slider-left-btn-${slider}">></button>
                     </div>
                     ${AppSlider({
-                       sliderName:"landing-product-slider",
-                       children:dataBase.map((item)=>{
+                       sliderName:`landing-product-slider-${slider}`,
+                       children:filterProductList(slider).map((item)=>{
                            return AppSliderItem({
                                 children:creatProductCard(item), 
                                 cardWidth:"320px", 
@@ -25,10 +40,10 @@ return(html`
                             })
                        }).join(""),
                        leftBtnClass: "landing-product-slider-left-btn",
-                       rightBtnClass: "landing-product-slider-right-btn",
+                       rightBtnClass:"landing-product-slider-right-btn",
                        viewGap: 25,
-                       moveNumber: 30,
-                       itemLength: 8,
+                       moveNumber: 300,
+                       itemLength:filterProductList.length,
                        posChar: "%"     
                     })
                     }
