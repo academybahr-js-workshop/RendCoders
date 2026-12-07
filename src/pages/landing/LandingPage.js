@@ -1,8 +1,10 @@
 import { categoriesGrid,landingBanerSlider, MainPagesLayout, productjsonAll } from "../../components/index.js"
 import { html } from "../../package/events/index.js"
+import { useState } from "../../package/state/index.js"
 
 
 const LandingPage = () => {  
+    // const [state, setState] = useState()
  
     return (MainPagesLayout({
         children:

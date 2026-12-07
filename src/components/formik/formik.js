@@ -66,9 +66,11 @@ return(html`
                         rightIcon:item.rightIcon,
                         onInput:(value)=>{changeInputHandler(item, value)}
                       })}
-                   ${errorList.includes(item.name)? `<span class="formik-error-message">${item.errorData.message}</span>` : ""}
+                       ${errorList.includes(item.name)? `<span class="formik-error-message">${item.errorData.message}</span>` : ""}
                     </div>
                    
+
+
 
 
                  `) 
@@ -81,3 +83,5 @@ return(html`
 
 
 }
+
+                  
