@@ -12,8 +12,8 @@ export const landingBanerSlider= ()=>{
 return(`
     
     <div class="landing-larg-slider">
-    <button class="landing-larg-slider-right-btn"><</button>
-    <button class="landing-larg-slider-left-btn">></button>
+    <button class="landing-larg-slider-right-btn">></button>
+    <button class="landing-larg-slider-left-btn"><</button>
     ${AppSlider({
        sliderName:"landing-larg-slider",
        children:largSliderData.map((item)=>{

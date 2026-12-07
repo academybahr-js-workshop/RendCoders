@@ -1,3 +1,5 @@
+import { customBtn } from "../../components/index.js"
+import { html } from "../events/index.js"
 import { useState } from "../state/index.js"
 
 export const AppSliderItem = ({children, cardWidth}) => {
@@ -21,7 +23,8 @@ export const AppSlider = ({
     setTimeout(() => {
         const leftBtnElem = document.querySelector(`.${leftBtnClass}`)
         const rightBtnElem = document.querySelector(`.${rightBtnClass}`)
-
+console.log("leftBtnElem==>",leftBtnElem)
+console.log("rightBtnElem==>",rightBtnElem)
         rightBtnElem.addEventListener("click", () => {
             if (position < (100 * (itemLength - 1)) || position == 0) {
                 setPosition(position + (moveNumber + viewGap))
@@ -35,7 +38,7 @@ export const AppSlider = ({
         })
     }, 100)
 
-    return (`
+    return (html`
         <div class="app-slider-container">
             <div
                 class="app-slider-gallery"
@@ -44,6 +47,16 @@ export const AppSlider = ({
             >
                 ${children}
             </div>
+             
+              <div class="app-slider-btn" >
+                            
+                    ${customBtn({type:"submit",classname:leftBtnClass,text:"<", onclick:()=>{}})}
+                        
+                    ${customBtn({type:"submit",classname:rightBtnClass,text:">", onclick:()=>{}})}
+                    
+             </div>
         </div>
     `)
-}
+} 
+                // <button class="${leftBtnClass}"><</button>
+                // <button class="${rightBtnClass}">></button>

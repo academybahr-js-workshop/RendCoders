@@ -2,3 +2,17 @@ body{
     margin: 0;
     background: #fff;
 }
+@font-face {
+    font-family: samimBold;
+    src: url(./assets/fonts/Samim-Bold-FD.ttf);
+}
+
+@font-face {
+    font-family: samim;
+    src: url(./assets/fonts/Samim-FD.ttf);
+}
+
+@font-face {
+    font-family: shabnam;
+    src: url(./assets/fonts/Shabnam-FD.ttf);
+}

@@ -8,10 +8,11 @@ position: relative;
 
     width: 30px;
     height: 30px;
+    border-radius: 15px;
     background: transparent;
     position: absolute;
-    top: 700px;
-      left: 1050px;
+    top: 750px;
+       right:150px;
     z-index: 100;
 }
 .landing-larg-slider-left-btn{
@@ -19,7 +20,9 @@ position: relative;
     height: 30px;
     background: transparent;
     position: absolute;
-    top: 700px;
-    left: 1100px;
+    top: 750px;
+    right:100px;
     z-index: 100;
+    border-radius: 15px;
+
 }

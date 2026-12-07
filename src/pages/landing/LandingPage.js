@@ -11,11 +11,11 @@ const LandingPage = () => {
             (html`
             <div class="landing-page">
                 ${landingBanerSlider()}
-                ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر",sliderTitle:"shomiz"})}
-                ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر",sliderTitle:"pafer"})}
-                ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر",sliderTitle:"capwoman"})}
-                ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر",sliderTitle:"shirt"})}
-               ${categoriesGrid({righttitle:"پرفروش ترینها",lefttitle:"بیشتر",sliderTitle:"dress"})}
+                ${categoriesGrid({righttitle:"پرفروش ترین ها",lefttitle:"مشاهده بیشتر",sliderTitle:"shomiz"})}
+                ${categoriesGrid({righttitle:"پافر و کاپشن",lefttitle:"مشاهده بیشتر",sliderTitle:"pafer"})}
+                ${categoriesGrid({righttitle:"جدید ترین ها",lefttitle:"مشاهده بیشتر",sliderTitle:"capwoman"})}
+                ${categoriesGrid({righttitle:"تیشرت و پیراهن",lefttitle:"مشاهده بیشتر",sliderTitle:"shirt"})}
+               ${categoriesGrid({righttitle:"جدیدترین ها",lefttitle:"مشاهده بیشتر",sliderTitle:"dress"})}
 
             </div>
        `)

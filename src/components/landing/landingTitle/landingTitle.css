@@ -4,6 +4,7 @@
     display: flex;
     justify-content: space-around;
     flex-direction: row;
+    font-family: shabnam;
 }
 .landing-title-right{
     /* width: 10%; */

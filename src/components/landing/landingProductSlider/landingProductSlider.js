@@ -24,26 +24,22 @@ export const landingProductSlider=(slider)=>{
   
   return(html`
     
-     <div class="landing-page-product-slider">
-                     <div class="landing-page-product-slider-btn">
-                    <button class="landing-product-slider-right-btn-${slider}"><</button>
-                    <button class="landing-product-slider-left-btn-${slider}">></button>
-                    </div>
-                    ${AppSlider({
+                   <div class="landing-page-product-slider">
+                          ${AppSlider({
                        sliderName:`landing-product-slider-${slider}`,
+
                        children:filterProductList(slider).map((item)=>{
                            return AppSliderItem({
                                 children:creatProductCard(item), 
                                 cardWidth:"320px", 
                                 cardHeight:"380px",
-                          
-                            })
+                            })     
                        }).join(""),
-                       leftBtnClass: "landing-product-slider-left-btn",
-                       rightBtnClass:"landing-product-slider-right-btn",
+                       leftBtnClass: `landing-product-slider-left-btn-${slider}`,
+                       rightBtnClass:`landing-product-slider-right-btn-${slider}`,
                        viewGap: 25,
-                       moveNumber: 300,
-                       itemLength:filterProductList.length,
+                       moveNumber: 10,
+                       itemLength:filterProductList(slider).length,
                        posChar: "%"     
                     })
                     }
@@ -55,7 +51,6 @@ export const landingProductSlider=(slider)=>{
     
     
     `)
-
 
 }
 // ${landingTitle({ rightTitle:rightText , leftTitle:leftText  })}
