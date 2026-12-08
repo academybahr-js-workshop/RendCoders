@@ -1,13 +1,18 @@
 .main-pages-container{
-
+/* border:5px solid rgb(224, 235, 22); */
 width: 100%;
 display: flex;
 justify-content: center;
-
+/* margin-bottom: 80px; */
 }
 .main-pages-holder{
 width: 90%;
 /* background: black; */
+height: auto;
 
+
+}
+.app-footer-pages{
+    width: 100%;
 
 }

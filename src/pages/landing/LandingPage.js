@@ -7,6 +7,7 @@ const LandingPage = () => {
     // const [state, setState] = useState()
  
     return (MainPagesLayout({
+        
         children:
             (html`
             <div class="landing-page">

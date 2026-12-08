@@ -17,7 +17,7 @@ import { iconComp } from "./IconComp/iconComp.js"
 import { extractFormData } from "./formik/extractFormData.js"
 import { productjsonAll } from "./Database/productjson.js"
 import { productjsonPafer } from "./Database/productjson.js"
-
+import { AppFooter } from "./footer/appFooter.js"
 
 
 export{
@@ -39,6 +39,7 @@ export{
     iconComp,
     extractFormData,
     productjsonAll,
-    productjsonPafer
+    productjsonPafer,
+    AppFooter
     
 }

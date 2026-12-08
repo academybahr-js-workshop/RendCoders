@@ -50,8 +50,7 @@ console.log("rightBtnElem==>",rightBtnElem)
              
               <div class="app-slider-btn" >
                             
-                    ${customBtn({type:"submit",classname:leftBtnClass,text:"<", onclick:()=>{}})}
-                        
+                    ${customBtn({type:"submit",classname:leftBtnClass,text:"<", onclick:()=>{}})}      
                     ${customBtn({type:"submit",classname:rightBtnClass,text:">", onclick:()=>{}})}
                     
              </div>

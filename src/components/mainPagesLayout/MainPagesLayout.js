@@ -1,9 +1,11 @@
+import { html } from "../../package/events/index.js"
 import {AppHeader} from "../app-header/AppHeader.js"
+import { AppFooter } from "../footer/appFooter.js"
 
 
  export const MainPagesLayout=({children})=>{
 
-return(`
+return(html`
     
     <div class="app-header-pages">
        ${AppHeader()}
@@ -12,8 +14,11 @@ return(`
        <div class="main-pages-holder">
           ${children}
        </div>
+      
     </div>
-    
+     <div class="app-footer-pages">
+       ${AppFooter()}
+    </div>
     `)
 
 }

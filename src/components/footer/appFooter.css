@@ -1,0 +1,140 @@
+
+.appFooter {
+    width: 100%;
+    background-color: #07192a;
+    color: #bfc7d0;
+    direction: rtl;
+    font-family: Tahoma;
+    box-sizing: border-box;
+    padding: 55px 45px 0;
+}
+
+
+
+.appFooter-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding-bottom: 45px;
+}
+
+
+
+.appFooter-top-logo {
+    width: 23%;
+}
+
+.appFooter-top-logo h3 {
+    color: #e99b22;
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.appFooter-top-logo p {
+    font-size: 12px;
+    line-height: 2;
+    margin: 0;
+    text-align: justify;
+}
+
+
+
+.footer-top-about {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    width: 15%;
+}
+
+.footer-top-about h4 {
+    color: #d7dce2;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.footer-top-about a {
+    color: #aeb8c4;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-top-about a:hover {
+    color: #e99b22;
+}
+
+/* چهار مربع سمت چپ */
+
+.footer-top-icons {
+    display: grid;
+    grid-template-columns: repeat(2, 55px);
+    grid-template-rows: repeat(2, 55px);
+    gap: 12px;
+    width: 15%;
+}
+
+.icon-squer{
+    background-color: #c1c6ce;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon-squer:hover {
+    background-color: #e99b22;
+}
+
+/* قسمت پایین */
+
+.appFooter-bottom {
+    border-top: 1px solid #293849;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    direction: ltr;
+}
+
+.appFooter-bottom-icons{
+    display: flex;
+    gap: 18px;
+}
+
+.appFooter-bottom-icons a {
+    color: #c1c6ce;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.appFooter-bottom-icons a:hover {
+    color: #e99b22;
+}
+
+.appFooter-bottom p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* ریسپانسیو در موبایل */
+
+@media (max-width: 768px) {
+
+    .appFooter-top {
+        flex-wrap: wrap;
+    }
+
+    appFooter-top-logo,
+    .footer-top-about {
+        width: 40%;
+    }
+
+    .footer-top-icons {
+        width: 100%;
+    }
+
+    .appFooter-bottom {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
