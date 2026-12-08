@@ -1,17 +1,21 @@
-import { AuthLayout, customBtn, CustomInput, formik } from "../../../components/index.js"
+import { AuthLayout, formik } from "../../../components/index.js"
 import { html } from "../../../package/events/index.js"
 import { useNavigation } from "../../../package/router/router.js"
+import { http } from "../../../services/interceptor/index.js"
 
  const loginPage=()=>{
-    const navigation=useNavigation()
-   const inputData=[
+ const navigation=useNavigation()
+       const inputData=[
                 {
                     label:"ایمیل یا شماره تماس",
                     containerWidth:"100%",
                     name:"email",  
                     placeholder:"ایمیل یا شماره تماس خود را وارد کنید",
                     type:"email",
-                    errorMessage:"please enter your email",
+                    errorData:{
+                        regex:/^([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|(\+98|0)?9\d{15})$/,
+                       message:"لطفا ایمیل یا شماره را به درستی وارد کنید"
+                    },
                     leftIcon:"./src/assets/icons/email.svg",
                     rightIcon:"",
                       
@@ -24,7 +28,10 @@ import { useNavigation } from "../../../package/router/router.js"
                     name:"password",  
                     placeholder:"رمز عبور خود را وارد کنید",
                     type:"password",
-                    errorMessage:"please enter your password",
+                     errorData:{
+                        regex:/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#^_-])[A-Za-z\d@$!%*?&#^_-]{8,}$/,
+                        message:"لطفا رمز عبور را وارد کنید"
+                    },
                     leftIcon:"./src/assets/icons/password.svg",
                     rightIcon:"./src/assets/icons/eye.svg",
                          
@@ -33,13 +40,21 @@ import { useNavigation } from "../../../package/router/router.js"
 
                 ] 
 
+
+const submitHandler=(formData)=>{
+console.log("formData==>",formData)
+
+// const userData=JSON.parse(localStorage.getItem("onlineShopInitialDatabase"))
+ http.get("/users")
+}
+
  return(html`
    ${AuthLayout({
     title:"ورود به حساب کاربری",
     subTitle:"برای ورود به حساب کاربری مشخصات خود را وارد کنید",
     rightText:"تازه وارد هستید؟ ",
     leftText:" ایجاد حساب کاربری",
-    formChildren : formik({inputData:inputData,className:"",buttonText:"ورود به حساب کاربری" }) ,
+    formChildren : formik({inputData:inputData,className:"",buttonText:"ورود به حساب کاربری" , onsubmit:(formData)=>{submitHandler(formData)}}) ,
    rightTextonClick:()=>{navigation("/auth/rigester")}
      
 })} 

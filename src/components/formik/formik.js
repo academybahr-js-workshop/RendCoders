@@ -6,21 +6,22 @@ import { extractFormData } from "./extractFormData.js"
 
 export const formik=({inputData,className,onsubmit,buttonText})=>{
 
-const[showErrorMessageFlag,setShowErrorMessageFlag]=useState(false)
-const[allError,setAllError]=useState([]) 
+// const[showErrorMessageFlag,setShowErrorMessageFlag]=useState(false)
+// const[allError,setAllError]=useState([]) 
 
 const [errorList,setErrorList]=useState([])
-
+let errorkey=[]
  const submitHandler=(event)=>{
+
     const formData=extractFormData(event.target)
     
-    let errorkey=[]
+    
      for( let key in formData){
        if (formData[key]==""){
         errorkey=[...errorkey,key]
         setErrorList(errorkey) 
-        setAllError(errorkey)
-        setShowErrorMessageFlag(true)
+        // setAllError(errorkey)
+        // setShowErrorMessageFlag(true)
       }
     }
     if(errorList.length==0){
@@ -29,7 +30,7 @@ const [errorList,setErrorList]=useState([])
         
     
  }   
-console.log("errorList==>",errorList)
+// console.log("errorList==>",errorList)
 
 const changeInputHandler=(inputItem,inputValue)=>{
 
@@ -45,8 +46,8 @@ const changeInputHandler=(inputItem,inputValue)=>{
     setErrorList(filterError)
     // console.log("filterError==>",filterError)
    }else{
-     
-    setErrorList(allError)
+     errorkey=[...errorkey,inputItem.name]
+    setErrorList(errorkey)
    }
 }
  

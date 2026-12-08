@@ -5,7 +5,7 @@ export const extractFormData = (formTarget, formLength) => {
     const inputName = formTarget[i].getAttribute("name");
     const tagName = formTarget[i].tagName
 
-    console.log("tagName ==>", tagName)
+    // console.log("tagName ==>", tagName)
 
     if (tagName != "BUTTON") {
       let inputValue;

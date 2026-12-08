@@ -1,0 +1,50 @@
+
+// Bahracademi@1405
+const store = {
+   users:[
+    {
+      id:1,
+      userName:"Negar",
+      emailOrPhoneNumber:"negar@gmail.com",
+      password:"negar1394"        
+    },
+    {
+      id:2,
+      userName:"yas",
+      emailOrPhoneNumber:"yas@gmail.com",
+      password:"yas1399"        
+    },
+    {
+      id:3,
+      userName:"yasna",
+      emailOrPhoneNumber:"yasna@gmail.com",
+      password:"yasna1394"        
+    },
+    {
+      id:4,
+      userName:"mersana",
+      emailOrPhoneNumber:"mersana@gmail.com",
+      password:"mersana1399"        
+    }
+    
+   ],
+
+   products:[],
+   product_type:[],
+
+
+}
+
+export const creatDataBase=()=>{
+
+  const getDatabase= localStorage.getItem("onlineShopInitialDatabase")
+
+   if(!getDatabase){
+    localStorage.setItem("onlineShopInitialDatabase",JSON.stringify(store));
+
+   }
+
+//   console.log("getDatabase=>",getDatabase)
+
+
+}

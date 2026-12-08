@@ -23,8 +23,8 @@ export const AppSlider = ({
     setTimeout(() => {
         const leftBtnElem = document.querySelector(`.${leftBtnClass}`)
         const rightBtnElem = document.querySelector(`.${rightBtnClass}`)
-console.log("leftBtnElem==>",leftBtnElem)
-console.log("rightBtnElem==>",rightBtnElem)
+// console.log("leftBtnElem==>",leftBtnElem)
+// console.log("rightBtnElem==>",rightBtnElem)
         rightBtnElem.addEventListener("click", () => {
             if (position < (100 * (itemLength - 1)) || position == 0) {
                 setPosition(position + (moveNumber + viewGap))
