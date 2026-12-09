@@ -1,6 +1,7 @@
 import { AuthLayout, formik } from "../../../components/index.js"
 import { html } from "../../../package/events/index.js"
 import { useNavigation } from "../../../package/router/router.js"
+import { loginApiHandler } from "../../../services/api/auth.api.js"
 import { http } from "../../../services/interceptor/index.js"
 
  const loginPage=()=>{
@@ -9,7 +10,7 @@ import { http } from "../../../services/interceptor/index.js"
                 {
                     label:"ایمیل یا شماره تماس",
                     containerWidth:"100%",
-                    name:"email",  
+                    name:"emailOrPhoneNumber",  
                     placeholder:"ایمیل یا شماره تماس خود را وارد کنید",
                     type:"email",
                     errorData:{
@@ -42,10 +43,13 @@ import { http } from "../../../services/interceptor/index.js"
 
 
 const submitHandler=(formData)=>{
-console.log("formData==>",formData)
+// console.log("formData==>",formData)
+loginApiHandler(formData)
 
 // const userData=JSON.parse(localStorage.getItem("onlineShopInitialDatabase"))
- http.get("/users")
+//  const userList=http.get("/users/2")
+//  console.log("userList==>",userList)
+// http.post("/users")
 }
 
  return(html`

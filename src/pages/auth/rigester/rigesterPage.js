@@ -1,6 +1,8 @@
 import { AuthLayout, formik } from "../../../components/index.js"
 import { html } from "../../../package/events/index.js"
 import { useNavigation } from "../../../package/router/router.js"
+import { registerApiHandler} from "../../../services/api/auth.api.js"
+import { http } from "../../../services/interceptor/index.js"
 
 const rigesterPage=()=>{
 const navigation=useNavigation()
@@ -8,7 +10,7 @@ const navigation=useNavigation()
                 {
                     label:"ایمیل یا شماره تماس",
                     containerWidth:"100%",
-                    name:"email",  
+                    name:"emailOrPhoneNumber",  
                     placeholder:"ایمیل یا شماره تماس خود را وارد کنید",
                     type:"email",
                     errorData:{
@@ -22,24 +24,27 @@ const navigation=useNavigation()
                 },
 
                 {
-                    label:"رمز عبور",
+                    label:"نام",
                     containerWidth:"100%",
-                    name:"password",  
-                    placeholder:"رمز عبور خود را وارد کنید",
-                    type:"password",
-                    errorData:{
-                        regex:/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#^_-])[A-Za-z\d@$!%*?&#^_-]{8,}$/,
-                        message:"لطفا رمز عبور را وارد کنید"
+                    name:"userName",  
+                    placeholder:"نام خود را وارد کنید",
+                    type:"text",
+                    
+                       errorData:{
+                         regex:/^[\p{L}]+(?:[ \u200c'-][\p{L}]+)*$/u,
+                           message:"لطفا نام را وارد کنید"
                     },
-                    leftIcon:"./src/assets/icons/password.svg",
-                    rightIcon:"./src/assets/icons/eye.svg",
+                     
+                  
+                    leftIcon:"./src/assets/icons/user.svg",
+                    rightIcon:"",
                          
 
                 },
                 {
-                    label:"تکرار رمز عبور",
+                    label:" رمز عبور",
                     containerWidth:"100%",
-                    name:"repeatpassword",  
+                    name:"password",  
                     placeholder:"رمز عبور خود را وارد کنید",
                     type:"password",
                     errorData:{
@@ -55,7 +60,9 @@ const navigation=useNavigation()
                 ] 
 
 const submitHandler=(formData)=>{
-console.log("formData==>",formData)                 
+// console.log("formData==>",formData) 
+// http.post("/users",formData)      
+registerApiHandler(formData)          
 }
 return(html`
     <div class="rigester-page">
