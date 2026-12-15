@@ -1,7 +1,8 @@
 import { html } from "../../package/events/index.js"
+import { injectStyle } from "../../package/inject-style/injectStyle.js"
 import { Logo } from "../logo/Logo.js"
 
-
+injectStyle("./src/components/auth/authLayout.css")
 
 export const AuthLayout = ({title,subTitle,formChildren,rightText,leftText,rightTextonClick}) => {
     return (html`

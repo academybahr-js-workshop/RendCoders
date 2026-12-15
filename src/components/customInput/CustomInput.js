@@ -1,6 +1,10 @@
 import { html } from "../../package/events/index.js"
+import { injectStyle } from "../../package/inject-style/injectStyle.js"
 import { useState } from "../../package/state/index.js"
 import { iconComp } from "../index.js"
+
+
+injectStyle("./src/components/customInput/customInput.css")
 
 export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,leftIcon,rightIcon}) =>{
    const [inputPasswordType,setInputPasswordType]=useState("password")

@@ -1,0 +1,18 @@
+.filter-block {
+  width: 280px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 16px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  accent-color: #f59e0b;
+  cursor: pointer;
+}
+
+.filter-block h3 {
+  margin: 0 0 15px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}

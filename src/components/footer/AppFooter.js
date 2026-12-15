@@ -1,4 +1,7 @@
 import { html } from "../../package/events/index.js"
+import { injectStyle } from "../../package/inject-style/injectStyle.js"
+
+injectStyle("./src/components/footer/appFooter.css")
 
 export const AppFooter=()=>{
 

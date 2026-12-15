@@ -1,0 +1,47 @@
+body {
+  direction: rtl;
+  background-color: #fdfbfbfd;
+}
+
+.filter-sidebar {
+  /* border: 1px solid #333; */
+  height: fit-content;
+  width: 280px;
+  /* padding: 20px; */
+}
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.filter-block {
+  display: flex;
+  flex-flow: column;
+  height: fit-content;
+  border-radius: 5px;
+  border: 1px solid #d9d6d6;
+  margin-top: 20px;
+  gap: 15px;
+  background-color: white;
+}
+.filter-block > label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.price-holder {
+  display: flex;
+  flex-flow: column;
+}
+/* .filter-block > output {
+  text-indent: left;
+  direction: ltr;
+} */
+.filter-header > button {
+  border: none;
+  background-color: white;
+}
+.filter-block input[type="checkbox"] {
+  accent-color: #ff7a00;
+}

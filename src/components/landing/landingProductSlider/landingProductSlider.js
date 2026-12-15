@@ -1,8 +1,11 @@
 import { html } from "../../../package/events/index.js"
+import { injectStyle } from "../../../package/inject-style/injectStyle.js"
 import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
 import { creatProductCard } from "../../creatProductCard/creatProductCard.js"
+import { ProductCardjson } from "../../Database/ProductCardjson.js"
 import { productjsonAll } from "../../Database/productjson.js"
 
+injectStyle("./src/components/landing/landingProductSlider/landingProductSlider.css")
 
 const filterItems=(jsonList,filtercallback)=>{
     const results=[];
@@ -14,7 +17,7 @@ const filterItems=(jsonList,filtercallback)=>{
     return results;
    }
    const filterProductList=(filterName)=>{
-    const filtercloth=filterItems(productjsonAll,el => el.category === filterName)
+    const filtercloth=filterItems(ProductCardjson,el => el.name === filterName)
     return filtercloth
 
    }

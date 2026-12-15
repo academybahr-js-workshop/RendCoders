@@ -29,6 +29,11 @@ export const loginApiHandler=(data)=>{
      const navigation=useNavigation()
      const users=http.get("/users")
 
+      if (!data || !data.emailOrPhoneNumber || !data.password){
+       error("لطفا ایمیل  خود را وارد کنید")
+       return
+     }
+
      const findUser=users.find(user => user.emailOrPhoneNumber == data.emailOrPhoneNumber)
 
      if(findUser){
@@ -47,5 +52,5 @@ export const loginApiHandler=(data)=>{
             error("کاربری با این شماره همراه یا ایمیل وجود ندارد لطفا ابتدا ثبت نام کنید")
             navigation("/auth/rigester")
 
-}
+    }
 }

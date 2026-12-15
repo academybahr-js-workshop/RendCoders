@@ -1,0 +1,29 @@
+.product-content {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  width: 100%;
+}
+
+.product-page-side-right-filter {
+  order: 1;
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.product-page-side-left-cards {
+  order: 2;
+  flex: 1;
+  min-width: 0;
+}
+.product-page-side-left-cards {
+  order: 2;
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}

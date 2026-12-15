@@ -1,3 +1,8 @@
+import { injectStyle } from "../inject-style/injectStyle.js"
+
+
+injectStyle("./src/package/toast/toast.css")
+
 let toastArray = []
 let container = null
 let removeTimer = null

@@ -1,6 +1,9 @@
 import { customBtn } from "../../components/index.js"
 import { html } from "../events/index.js"
+import { injectStyle } from "../inject-style/injectStyle.js"
 import { useState } from "../state/index.js"
+
+injectStyle("./src/package/slider/appSlider.css")
 
 export const AppSliderItem = ({children, cardWidth}) => {
     return (`

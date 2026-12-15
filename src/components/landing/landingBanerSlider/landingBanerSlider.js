@@ -1,5 +1,8 @@
 
+import { injectStyle } from "../../../package/inject-style/injectStyle.js"
 import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
+
+injectStyle("./src/components/landing/landingBanerSlider/landingBanerSlider.css")
 
 export const landingBanerSlider= ()=>{
 

@@ -1,3 +1,7 @@
+import { injectStyle } from "../../../package/inject-style/injectStyle.js"
+
+injectStyle("./src/components/landing/landingTitle/landingTitle.css")
+
 export const landingTitle=({rightTitle,leftTitle})=>{
 
 return(`

@@ -1,7 +1,9 @@
 import { html } from "../../package/events/index.js"
+import { injectStyle } from "../../package/inject-style/injectStyle.js"
 import {AppHeader} from "../app-header/AppHeader.js"
 import { AppFooter } from "../footer/appFooter.js"
 
+injectStyle("./src/components/mainPagesLayout/MainPagesLayout.css")
 
  export const MainPagesLayout=({children})=>{
 

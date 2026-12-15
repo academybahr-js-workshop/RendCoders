@@ -12,7 +12,7 @@ import { http } from "../../../services/interceptor/index.js"
                     containerWidth:"100%",
                     name:"emailOrPhoneNumber",  
                     placeholder:"ایمیل یا شماره تماس خود را وارد کنید",
-                    type:"email",
+                    type:"text",
                     errorData:{
                         regex:/^([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|(\+98|0)?9\d{15})$/,
                        message:"لطفا ایمیل یا شماره را به درستی وارد کنید"
