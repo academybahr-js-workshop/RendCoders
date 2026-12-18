@@ -25,6 +25,10 @@ import { checkBox } from "./checkBox/checkBox.js";
 import { PriceFilter } from "./PriceFilter/PriceFilter.js";
 import { SortHeader } from "./SortHeader/SortHeader.js";
 import { Pagination } from "./productpage/Pagination/Pagination.js";
+import { landingTizer } from "./landing/landingTizer/landinTizer1/landingTizer.js";
+import { landingTizerTwo } from "./landing/landingTizer/landingTizer2/landingTizerTwo.js";
+
+
 export {
   AppHeader,
   CustomInput,
@@ -53,4 +57,6 @@ export {
   PriceFilter,
   SortHeader,
   Pagination,
+  landingTizer,
+  landingTizerTwo
 };

@@ -1,4 +1,10 @@
 
+
+.dark .app-navigation>span{
+     color: #fff;
+}
+
+
 .app-navigation{
     display: flex;
     align-items: center;
@@ -6,9 +12,18 @@
 }
 
 .app-navigation>span{
-    font-size: 17px;
-    font-weight: 500px;
-    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: samim;
     cursor: pointer;
+   color: #08182A;
+    line-height: 100%;
 
+}
+.app-navigation>span:hover{
+   
+    font-weight: 700;
+     font-weight: bold;
+
+   
 }

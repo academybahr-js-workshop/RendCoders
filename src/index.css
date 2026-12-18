@@ -1,7 +1,18 @@
 body{
-    margin: 0;
+    display: flex;
+    justify-content: center;
     background: #fff;
+    width: 1440px;
+    
+     margin-right: auto;
+    margin-left: auto;
 }
+.dark{
+background: #222;
+color: #fff;
+
+}
+
 @font-face {
     font-family: samimBold;
     src: url(./assets/fonts/Samim-Bold-FD.ttf);

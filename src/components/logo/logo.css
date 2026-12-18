@@ -9,12 +9,30 @@
 }
 
 .logo-image {
-    width: 23px;
-    height: 23px;
+    width: 26px;
+    height: 26px;
+    margin-bottom: 15px;
+
 }
 
 .logo-text {
-    color: orange;
-    font-size: 17px;
-    font-weight: 600;
+    color: #FE8B1E;
+    font-size: 24px;
+    font-weight: 400;
+    width: 39px;
+    height: 37px;
+    line-height: 100%;
+    /* font-style: italic; */
+     font-family: Samim;
+
+    
+}
+
+@media screen and (max-width:600px) {
+.logo-text {
+     font-size: 18px;
+}
+
+
+
 }

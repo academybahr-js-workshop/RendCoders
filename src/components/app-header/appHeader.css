@@ -1,38 +1,65 @@
+
+.dark-mood-btn{
+        margin-left: 40px;
+        border-radius: 20px;
+        width: 45px;
+        height: 40px;
+        background: transparent;
+        border: initial;
+}
+
+.dark .app-header {
+  background: #222;  
+}
+
 .app-header{
 width: 100%;
-height: 120px;
-background: white;
+height: 153px;
+background: #FFFFFF ;
 display: flex;
 justify-content: center;
 /* border: 1px solid red; */
+/* position: relative; */
 
 
 }
 .holder{
 /* border: 1px solid black; */
-width:90%;
+width:100%;
 height: 100%;
-
+margin-right: 80px;
+margin-left: 80px;
 }
 .top{
 
 width: 100%;
-height: 50%;
-background: white;
+height: 89px;;
+/* background: white; */
 display: flex;
 justify-content:space-between;
 align-items: center;
 /* border: 1px solid red; */
     
 }
+
 .bottom{
     
 width: 100%;
-height: 30%;
+height: 64px;
 display: flex;
-justify-content: space-between;
-
+justify-content:space-between;
+/* border: 1px solid red; */
+align-items: center;
 }
+
+.dark-mood-btn  button {
+/* position: absolute; */
+/* left: 120px; */
+/* border-radius: 20px; */
+width: 40px;
+height: 40px;
+}
+
 .logo-header{
     width: 10%;
     display: flex;
@@ -48,15 +75,15 @@ justify-content: space-between;
     gap: 15px;
 }
 .search-header input{
-background: rgb(227, 224, 221);
-border-radius: 15px;
-font-size: 14px;
+    background: rgb(227, 224, 221);
+    border-radius: 15px;
+    font-size: 14px;
 }
 
 
 .login-btn{
 
-background: transparent;
+/* background: transparent; */
 align-items: center;
 border: 1px solid black;
 padding-inline: 20px;
@@ -69,20 +96,144 @@ width: 120px;
 }
 
 
-.left{
-    
-width: 20%;
-/* height: 100%; */
-/* border: 1px solid black; */
 
-}
 
 .right{
     display: flex;
     justify-content: space-around;
-    /* gap: 50px; */
-/* height: 100%; */
+    /* border: 1px solid black; */
+    direction: rtl;
+    width: 300px;
+    height: 40px;
+    text-indent: 20px;
+    position: relative;
+    left: 50px;
+    white-space: nowrap;
+   
+}
+
+.middel{
+    display: flex;
+   
+
+     width: 00px;
+    height: 40px;
+   
 /* border: 1px solid black; */
-direction: rtl;
-text-indent: 20px;
+
+}
+.left{
+    display: flex;
+    justify-content:end ;
+    margin-right: 50px;
+     width: 300px;
+    height: 40px;
+   
+/* border: 1px solid black; */
+
+}
+.responsive-mobile{
+   
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+/* border: 1px solid black; */
+    display: none;
+    z-index: 100;
+  
+}
+
+.hide{
+    display: none;
+}
+
+.responsive-btn{
+    border-radius: 5px;
+    padding-inline: 0px;
+    padding-block: 2px;
+    font-weight: bold;
+    font-size: 17px;
+    cursor: pointer; 
+    width: 35px;
+    height: 35px; 
+    /* overflow: hidden; */
+}
+
+.responsive-btn-menu-span{
+    /* display: block; */
+    /* border: 1px solid black; */
+        cursor: pointer;
+        width: 50px;
+        font-size: 12px;
+        font-weight: bold;
+        z-index: 20;
+  /* background-color: wheat; */
+  display: none;
+
+}
+
+.show{
+display: block;
+}
+
+.responsive-btn-menu-span-landing{
+ /* border: 1px solid black; */
+    cursor: pointer;
+    /* text-align: center; */
+    padding-bottom: 5px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid gainsboro;
+    
+    
+
+}
+   
+   
+  
+
+/* /////////////////////////////responsive */
+
+
+@media screen and (max-width:600px) {
+    .login-btn{
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer; 
+            width: 90px;  
+            height: 40px;
+            white-space:unset;
+            padding-inline: 0px; 
+            
+    }
+    .app-header{
+        height: 110px;
+    }
+
+    .app-navigation{
+
+        display: none;
+    }
+    .responsive-mobile{
+        position: relative;
+        bottom: 20px;
+        display: block;
+    }
+
+    .dark-mood-btn{
+        margin-left: 30px;
+        margin-bottom: 30px;
+        border-radius: 20px;
+        width: 40px;
+        height: 40px;
+        background: transparent;
+        border: initial;
+}
+.left{
+     position: relative;
+        bottom: 20px;
+   
+}
+
+    
 }

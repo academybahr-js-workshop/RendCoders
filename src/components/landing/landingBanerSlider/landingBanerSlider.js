@@ -7,16 +7,17 @@ injectStyle("./src/components/landing/landingBanerSlider/landingBanerSlider.css"
 export const landingBanerSlider= ()=>{
 
     const largSliderData=[
-        {id:1, image:"./src/assets/photos/landing/image-slider/02.png"},
-        {id:2, image:"./src/assets/photos/landing/image-slider/01.png"},
-        {id:3, image:"./src/assets/photos/landing/image-slider/03.png"},
+
+        {id:1, image:"./src/assets/photos/landing/image-slider/04.jpg"},
+        {id:2, image:"./src/assets/photos/landing/image-slider/02.png"},
+        // {id:3, image:"./src/assets/photos/landing/image-slider/01.png"},
+        // {id:4, image:"./src/assets/photos/landing/image-slider/03.png"},
     
     ]
 return(`
     
     <div class="landing-larg-slider">
-    <button class="landing-larg-slider-right-btn">></button>
-    <button class="landing-larg-slider-left-btn"><</button>
+    
     ${AppSlider({
        sliderName:"landing-larg-slider",
        children:largSliderData.map((item)=>{
