@@ -1,3 +1,7 @@
+.dark .landing-title-right{
+    color: #fff;
+}
+
 .landing-title{
 
     margin-bottom: 2%;
@@ -61,6 +65,9 @@ height: 100%;
 
 
 
+}
+.dark .landing-title-left{
+    color: #fff;
 }
 .landing-title-left{
      display: flex;

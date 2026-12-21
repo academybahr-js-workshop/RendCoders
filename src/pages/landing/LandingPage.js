@@ -13,15 +13,16 @@ const LandingPage = () => {
         children:
             (html`
             <div class="landing-page">
+            
                 ${landingBanerSlider()}
                 ${categoriesGrid({righttitle:"پرفروش ترین ها",lefttitle:"مشاهده بیشتر",sliderTitle:"شومیز"})}
                 ${categoriesGrid({righttitle:"جدیدترین ها",lefttitle:"مشاهده بیشتر",sliderTitle:"شلوار"})}
-              ${landingTizer()}
+                ${landingTizer()}
                 ${categoriesGrid({righttitle:"هودی و سویشرت",lefttitle:"مشاهده بیشتر",sliderTitle:"هودی"})}
                 ${categoriesGrid({righttitle:"پافر و کاپشن",lefttitle:"مشاهده بیشتر",sliderTitle:"تیشرت"})}
-               ${landingTizerTwo()}
+                ${landingTizerTwo()}
                 ${categoriesGrid({righttitle:"پافر و کاپشن",lefttitle:"مشاهده بیشتر",sliderTitle:"کاپشن"})}
-                  ${categoriesGrid({righttitle:"شگفت انگیز ها",lefttitle:"مشاهده بیشتر",sliderTitle:"پیراهن"})}
+                ${categoriesGrid({righttitle:"شگفت انگیز ها",lefttitle:"مشاهده بیشتر",sliderTitle:"پیراهن"})}
             </div>
        `)
     }))

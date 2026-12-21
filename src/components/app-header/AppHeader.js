@@ -21,10 +21,42 @@ export const AppHeader=()=>{
    }
 
 
-    const clickDarkModeHandler=()=>{
-       document.body.classList.toggle("dark")      
 
-           }
+//    darkmood
+    const clickDarkModeHandler=()=>{
+        document.body.classList.toggle("dark")
+        const darkmood=document.querySelector(".dark-mood-btn2")
+        const lightmood=document.querySelector(".dark-mood-btn")
+        const darklogo=document.querySelector(".logo-image-hide")
+        const lightlogo=document.querySelector(".logo-image")
+        const darkBasket=document.querySelector(".basket-dark")
+        const lightBasket=document.querySelector(".basket-light")
+         const darkBaskettwo=document.querySelector(".basket-dark-two")
+        const lightBaskettwo=document.querySelector(".basket-light-two")
+
+
+        if(darkmood && lightmood){
+             darkmood.classList.toggle("show");
+             lightmood.classList.toggle("hide");
+             darklogo.classList.toggle("show");
+             lightlogo.classList.toggle("hide");
+             darkBasket.classList.toggle("show");
+             lightBasket.classList.toggle("hide");
+             darkBaskettwo.classList.toggle("show");
+             lightBaskettwo.classList.toggle("hide");
+
+            console.log("darkmood==>",darkBasket )
+            
+        }
+
+        
+        } 
+            
+      
+    //   end darkmood
+
+       
+          
            
    const navigation= useNavigation()
     
@@ -41,7 +73,9 @@ export const AppHeader=()=>{
       <div class="holder">
         <div class="top">
             <div class="logo-header">${Logo({})}</div>
-            
+           <div class="search-header"> ${CustomInput({containerWidth:"100%",type:"text",placeholder:"نام لباس یا برند...", rightIcon:"./src/assets/icons/search.svg",})}</div> 
+            <button class="dark-mood-btn" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood2.png" /></button>
+            <button class="dark-mood-btn2" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood1.png" /></button>
            <button class="login-btn" onclick=${()=>navigation("/auth/login")}> ورود /ثبت نام</button>
 
          </div>
@@ -57,13 +91,22 @@ export const AppHeader=()=>{
             ${appNavigation({dataNavigation:navigationData})}
             
         </div>
-        <div class="middel">
-            
-            
-        </div>
+        <div class="middel"></div>   
         
         <div class="left">
-        <button class="dark-mood-btn" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/contrast-2-fill.svg" /></button>
+        <div class="basket">
+         <div class="basket-one"  onclick=${()=>navigation("/basket")}>
+            <img src="./src/assets/icons/basket-light.png"   class="basket-light" />
+            <img src="./src/assets/icons/basket-dark.png"   class="basket-dark" />
+          </div>
+         
+         <div class="basket-two"  onclick=${()=>navigation("/basket")}> 
+         
+          <img src="./src/assets/icons/basket-light.png"   class="basket-light-two" />
+          <img src="./src/assets/icons/basket-dark.png"   class="basket-dark-two" />
+         </div>
+        </div>
+       
         </div>
      </div>
      </div>
@@ -75,5 +118,5 @@ export const AppHeader=()=>{
 
 
 
-//  <div class="search-header"> ${CustomInput({type:"text",placeholder:"نام لباس یا برند..."})}</div>
+ 
 // ${iconComp({src:"./src/assets/icons/color.svg",onClick:clickDarkModeHandler(console.log("al")),size:"30"})}

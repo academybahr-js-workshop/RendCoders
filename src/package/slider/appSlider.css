@@ -5,14 +5,13 @@
     /* padding-block: 10px; */
      font-family: samim;
      /* border: 1px solid black; */
-     height: auto;
+     /* height:565px; */
 }
 
 .app-slider-item {
     flex-shrink: 0;
     /* border: 1px solid black; */
-    /* border-radius: 20px; */
-    /* padding: 3px; */
+    
     box-sizing: border-box;
     /* border-radius: 30px; */
     overflow: hidden;
@@ -24,20 +23,19 @@
     display: flex;
     /* gap: 50px; */
     justify-content: flex-start;
-    /* position: relative; */
-    /* left: 0; */
+    
     transition: 0.6s ease-in-out;
     transform: translateX(0);
     /* overflow: hidden; */
 }
 .app-slider-btn{
 /* border: 2px solid rgb(106, 255, 0); */
+display: flex;
+gap: 24px;
 width: 100px;
 height: 40px;
-position: relative;
-/* top: 400px; */
-right: 650px;
-/* margin-top: 20px; */
+
+margin-right: 600px;
 
 }
 

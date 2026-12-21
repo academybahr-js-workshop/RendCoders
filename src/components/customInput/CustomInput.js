@@ -27,7 +27,7 @@ export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,
                 <input 
                 type="${type == "password" ? inputPasswordType : type}"
                 placeholder="${placeholder}"
-                
+               
                 oninput=${(event)=>{
                 setInputValue(event.target.value)  
                 onInput?.(event.target.value)

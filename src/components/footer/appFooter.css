@@ -118,23 +118,3 @@
 
 /* ریسپانسیو در موبایل */
 
-@media (max-width: 768px) {
-
-    .appFooter-top {
-        flex-wrap: wrap;
-    }
-
-    appFooter-top-logo,
-    .footer-top-about {
-        width: 40%;
-    }
-
-    .footer-top-icons {
-        width: 100%;
-    }
-
-    .appFooter-bottom {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-}

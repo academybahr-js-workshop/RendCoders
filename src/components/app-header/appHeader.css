@@ -1,25 +1,37 @@
 
 .dark-mood-btn{
-        margin-left: 40px;
-        border-radius: 20px;
-        width: 45px;
-        height: 40px;
-        background: transparent;
-        border: initial;
+    background: transparent;
+    border: initial;
+    position: relative;   
+    right: 100px;
 }
 
+.dark-mood-btn2{
+    background: transparent;
+    border: initial;
+    position: relative;   
+    right: 100px;
+    display: none;
+}
+.dark-mood-btn2 img{
+     width: 80px; 
+}
+    .dark-mood-btn img{
+        width: 80px;
+   }
+
 .dark .app-header {
-  background: #222;  
+   background: #222;  
 }
 
 .app-header{
-width: 100%;
-height: 153px;
-background: #FFFFFF ;
-display: flex;
-justify-content: center;
-/* border: 1px solid red; */
-/* position: relative; */
+    width: 100%;
+    height: 153px;
+    background: #FFFFFF ;
+    display: flex;
+    justify-content: center;
+    /* border: 1px solid red; */
+    /* position: relative; */
 
 
 }
@@ -67,17 +79,29 @@ height: 40px;
     justify-content: center;
 }
 .search-header{
+     background: #E8E8E8;
    direction: rtl;
-    width: 35%;
+    width: 505px;
+    height: 49px;
+    /* background: #E8E8E8; */
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: 15px;
+    position: relative;
+    right: 40px;
+  /* border: 1px solid #DDDDDD; */
+   
+    border-radius: 21px;
 }
 .search-header input{
-    background: rgb(227, 224, 221);
-    border-radius: 15px;
-    font-size: 14px;
+    width: 100%;
+    background: #E8E8E8;
+    border-radius: 40px;
+     padding-right: 16px;
+    padding-left: 16px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+    font-size: 14px; box-sizing: border-box;
+        height: 49px;
 }
 
 
@@ -85,14 +109,19 @@ height: 40px;
 
 /* background: transparent; */
 align-items: center;
-border: 1px solid black;
-padding-inline: 20px;
-padding-block: 8px;
-border-radius: 15px;
-font-weight: bold;
-font-size: 17px;
-cursor: pointer; 
-width: 120px; 
+border: 1.5px solid black;
+padding-top:12;
+padding-right: 16px;
+padding-bottom: 12px;
+padding-left: 16px;
+gap :8px;
+border-radius: 16px;
+font-weight: 400;
+font-family: samim;
+font-size: 16px;
+width: 126px;
+height: 49px;
+white-space: nowrap;
 }
 
 
@@ -114,9 +143,8 @@ width: 120px;
 
 .middel{
     display: flex;
-   
-
-     width: 00px;
+    
+    width: 400px;
     height: 40px;
    
 /* border: 1px solid black; */
@@ -126,12 +154,51 @@ width: 120px;
     display: flex;
     justify-content:end ;
     margin-right: 50px;
-     width: 300px;
+    width: 300px;
     height: 40px;
    
 /* border: 1px solid black; */
 
 }
+.basket{
+
+    /* border: 1px solid black; */
+    width: 104px;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    gap: 24px;
+}
+
+.basket-light{
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+
+}
+.basket-dark{
+   padding: 8px;
+    width: 40px;
+    height: 40px;
+    display: none;
+
+}
+.basket-light-two{
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+
+}
+.basket-dark-two{
+   padding: 8px;
+    width: 40px;
+    height: 40px;
+    display: none;
+
+}
+
+
 .responsive-mobile{
    
     display: flex;
@@ -185,8 +252,6 @@ display: block;
     margin-bottom: 5px;
     border-bottom: 1px solid gainsboro;
     
-    
-
 }
    
    

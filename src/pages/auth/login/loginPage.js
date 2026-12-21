@@ -5,7 +5,7 @@ import { loginApiHandler } from "../../../services/api/auth.api.js"
 import { http } from "../../../services/interceptor/index.js"
 
  const loginPage=()=>{
- const navigation=useNavigation()
+    const navigation=useNavigation()
        const inputData=[
                 {
                     label:"ایمیل یا شماره تماس",
@@ -42,28 +42,28 @@ import { http } from "../../../services/interceptor/index.js"
                 ] 
 
 
-const submitHandler=(formData)=>{
-// console.log("formData==>",formData)
-loginApiHandler(formData)
+    const submitHandler=(formData)=>{
+    // console.log("formData==>",formData)
+       loginApiHandler(formData)
 
-// const userData=JSON.parse(localStorage.getItem("onlineShopInitialDatabase"))
-//  const userList=http.get("/users/2")
-//  console.log("userList==>",userList)
-// http.post("/users")
-}
+    // const userData=JSON.parse(localStorage.getItem("onlineShopInitialDatabase"))
+    //  const userList=http.get("/users/2")
+    //  console.log("userList==>",userList)
+    // http.post("/users")
+    }
 
- return(html`
-   ${AuthLayout({
-    title:"ورود به حساب کاربری",
-    subTitle:"برای ورود به حساب کاربری مشخصات خود را وارد کنید",
-    rightText:"تازه وارد هستید؟ ",
-    leftText:" ایجاد حساب کاربری",
-    formChildren : formik({inputData:inputData,className:"",buttonText:"ورود به حساب کاربری" , onsubmit:(formData)=>{submitHandler(formData)}}) ,
-   rightTextonClick:()=>{navigation("/auth/rigester")}
-     
-})} 
+    return(html`
+    ${AuthLayout({
+        title:"ورود به حساب کاربری",
+        subTitle:"برای ورود به حساب کاربری مشخصات خود را وارد کنید",
+        rightText:"تازه وارد هستید؟ ",
+        leftText:" ایجاد حساب کاربری",
+        formChildren : formik({inputData:inputData,className:"",buttonText:"ورود به حساب کاربری" , onsubmit:(formData)=>{submitHandler(formData)}}) ,
+        rightTextonClick:()=>{navigation("/auth/rigester")}
+        
+    })} 
 
 
 
-`)}
+    `)}
 export default loginPage
