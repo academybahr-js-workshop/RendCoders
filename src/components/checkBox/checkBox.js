@@ -3,10 +3,22 @@ import { injectStyle } from "../../package/inject-style/injectStyle.js";
 
 injectStyle("./src/components/checkBox/checkBox.css");
 
+const openFilters = {};
+
 export const checkBox = ({ label, checkData, onClick, filter }) => {
+  const isOpen = openFilters[label] || false;
+
   return html`
-    <div class="filter-checkbox-block">
-      <div class="filter-header">
+    <div class="filter-checkbox-block"  ${isOpen ? "open" : ""}">
+      <div class="filter-header"
+          onclick=${(event) => {
+            const parent = event.target.closest(".filter-checkbox-block");
+
+            const isOpen = parent.classList.toggle("open");
+
+            openFilters[label] = isOpen;
+          }}
+      >
         <h3>${label}</h3>
         <button class="show-more">نمایش بیشتر</button>
       </div>

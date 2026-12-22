@@ -56,11 +56,11 @@ const productPage = () => {
   ];
 
   const checkDataSize = [
-    { id: 1, text: "32-34", value: "32-34" },
-    { id: 2, text: "36-38", value: "36-38" },
-    { id: 3, text: "40-42", value: "40-42" },
-    { id: 4, text: "44-46", value: "44-46" },
-    { id: 5, text: "48-50", value: "48-50" },
+    { id: 1, text: "S", value: "S" },
+    { id: 2, text: "M", value: "M" },
+    { id: 3, text: "L", value: "L" },
+    { id: 4, text: "XL", value: "XL" },
+    { id: 5, text: "2XL", value: "2XL" },
   ];
 
   const updateParamsHelper = (dynamicKey, dynamicValue) => {
@@ -86,18 +86,7 @@ const productPage = () => {
 
     setProducts(filterResult);
   };
-  // const checkClickHandler = (filterName, selectedItems) => {
-  //   const newState = {
-  //     ...searchParamsState,
-  //     [filterName]: selectedItems,
-  //   };
-
-  //   setSearchParamsState(newState);
-
-  //   const filterResult = getProductByFiltering(newState);
-
-  //   setProducts(filterResult);
-  // };
+  
 
   const searchInputHandler = (value) => {
     const newState = {
@@ -112,50 +101,21 @@ const productPage = () => {
     const filterResult = getProductByFiltering(newState);
     setProducts(filterResult);
   };
-  // const searchInputHandler = (value) => {
-  //   const newState = {
-  //     ...searchParamsState,
-  //     search: value,
-  //   };
+  
+  const sortHandler = (sortType) => {
+    const sortedProducts = [...products];
 
-  //   setSearchParamsState(newState);
+    if (sortType === "cheapest") {
+      sortedProducts.sort((a, b) => a.price - b.price);
+    } else if (sortType === "expensive") {
+      sortedProducts.sort((a, b) => b.price - a.price);
+    } else if (sortType === "newest") {
+      sortedProducts.sort((a, b) => b.id - a.id);
+    }
 
-  //   const filterResult = getProductByFiltering(newState);
-
-  //   setProducts(filterResult);
-  // };
-
-  // const checkClickHandler = (selectedCategories) => {
-  //   updateParamsHelper("category", selectedCategories);
-
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     category: selectedCategories,
-  //   });
-
-  //   setProducts(filterResult);
-  // };
-
-  // const checkClickHandler = (value) => {
-  //   updateParamsHelper("category", value.value);
-
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     category: value.value,
-  //   });
-  //   setProducts(filterResult);
-  // };
-  // const searchInputHandler = (value) => {
-  //   updateParamsHelper("search", value);
-
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     search: value,
-  //   });
-  //   setProducts(filterResult);
-  // };
-
-  // console.log("searchParamsState=>", searchParamsState);
+    setProducts(sortedProducts);
+    setCurrentPage(1);
+  };
 
   return MainPagesLayout({
     children: html`
@@ -207,19 +167,15 @@ const productPage = () => {
 
               const filterResult = getProductByFiltering(newState);
               setProducts(filterResult);
-              // setSearchParamsState(newState);
-              // console.log("state جدید:", newState);
-              // const filterResult = getProductByFiltering(newState);
-              // setProducts(filterResult);
+              
             })}
           </div>
 
           <div class="product-page-side-left-cards">
-            ${currentProducts
-              .map((item) => {
+            ${currentProducts.map((item) => {
                 return `
                              
-                                ${creatProductCard(item)}                            
+                 ${creatProductCard(item)}                            
                             `;
               })
               .join("")}
@@ -259,3 +215,67 @@ export default productPage;
 // return true;
 
 // })
+
+
+
+
+// const searchInputHandler = (value) => {
+  //   const newState = {
+  //     ...searchParamsState,
+  //     search: value,
+  //   };
+
+  //   setSearchParamsState(newState);
+
+  //   const filterResult = getProductByFiltering(newState);
+
+  //   setProducts(filterResult);
+  // };
+
+  // const checkClickHandler = (selectedCategories) => {
+  //   updateParamsHelper("category", selectedCategories);
+
+  //   const filterResult = getProductByFiltering({
+  //     ...searchParamsState,
+  //     category: selectedCategories,
+  //   });
+
+  //   setProducts(filterResult);
+  // };
+
+  // const checkClickHandler = (value) => {
+  //   updateParamsHelper("category", value.value);
+
+  //   const filterResult = getProductByFiltering({
+  //     ...searchParamsState,
+  //     category: value.value,
+  //   });
+  //   setProducts(filterResult);
+  // };
+  // const searchInputHandler = (value) => {
+  //   updateParamsHelper("search", value);
+
+  //   const filterResult = getProductByFiltering({
+  //     ...searchParamsState,
+  //     search: value,
+  //   });
+  //   setProducts(filterResult);
+  // };
+
+  // console.log("searchParamsState=>", searchParamsState);
+
+
+
+
+  // const checkClickHandler = (filterName, selectedItems) => {
+  //   const newState = {
+  //     ...searchParamsState,
+  //     [filterName]: selectedItems,
+  //   };
+
+  //   setSearchParamsState(newState);
+
+  //   const filterResult = getProductByFiltering(newState);
+
+  //   setProducts(filterResult);
+  // };

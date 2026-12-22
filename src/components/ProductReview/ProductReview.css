@@ -1,0 +1,46 @@
+/* بخش تب‌ها */
+.product-tabs-section {
+  grid-column: span 3;
+  margin-top: 30px;
+}
+.tab-buttons-bar {
+  display: flex;
+  background: #e1dfdf;
+  margin-bottom: 5px;
+  gap: 15px;
+  border-radius: 20px;
+  text-indent: 10px;
+}
+.tab-buttons-bar h2 {
+  padding: 10px 20px;
+  border-radius: 5px 5px 0 0;
+  background: transparent;
+  margin-left: 5px;
+  /* border: 1px solid #333; */
+  cursor: pointer;
+}
+/* .tab-buttons-bar button.is-active {
+  border-bottom: 2px solid #333;
+} */
+.tab-panel {
+  display: none;
+  border-radius: 20px;
+  padding: 30px;
+  line-height: 1.8;
+  border: 1px solid #ddd;
+  min-height: 200px;
+}
+.tab-panel.is-active {
+  display: block;
+}
+
+.tab-panel tr:nth-child(odd) {
+  background-color: #fbfafa;
+}
+/* .tab-button1 .is-active {
+  border-bottom: 2px solid #333;
+} */
+body.dark .tab-buttons-bar {
+  color: #333;
+  background: #888787;
+}

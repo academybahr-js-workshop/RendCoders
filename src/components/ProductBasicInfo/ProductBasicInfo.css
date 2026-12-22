@@ -1,0 +1,93 @@
+/* بخش اطلاعات میانی */
+.product-info-panel {
+  width: 800px;
+  padding: 0 10px;
+}
+
+.product-title-text {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #080c10;
+}
+
+.product-price {
+  color: rgb(59, 102, 59);
+  font-size: 35px;
+  margin: 50px;
+}
+
+.product-price > span {
+  font-size: 28px;
+}
+
+.add-to-basket-btn {
+  background: rgb(166, 202, 166);
+  padding: 15px 20px;
+  /* margin-right: 50px; */
+  border-radius: 10px;
+  font-size: 20px;
+  transition: 0.2s;
+  cursor: pointer;
+  height: 50px;
+  width: 700px;
+  white-space: nowrap;
+  font-weight: 50;
+}
+.add-to-basket-btn:hover {
+  background: #419241;
+  color: #fff;
+}
+.product-size {
+  display: flex;
+  flex-flow: row nowrap;
+  list-style: none;
+  padding: 10px;
+  margin: 10px;
+  gap: 10px;
+}
+.product-size li {
+  border: 1px solid #ccc;
+  padding: 8px 15px;
+  border-radius: 6px;
+  display: inline-block;
+  cursor: pointer;
+}
+.product-color {
+  display: flex;
+  flex-flow: row nowrap;
+  list-style: none;
+  padding: 10px;
+  margin: 10px;
+  gap: 10px;
+}
+.product-color li {
+  border: 1px solid #ccc;
+  padding: 8px 15px;
+  border-radius: 6px;
+  display: inline-block;
+  cursor: pointer;
+}
+.product-size label,
+.product-color label {
+  font-weight: 700;
+}
+.product-description {
+  font-weight: 200;
+}
+.product-size li.available {
+  background-color: orange;
+  color: white;
+}
+
+.product-size li.unavailable {
+  background-color: #eeeeee;
+  color: #5a5959;
+}
+.product-color li.available {
+  background-color: orange;
+  color: white;
+}
+.product-color li.unavailable {
+  background-color: #eeeeee;
+  color: #5a5959;
+}

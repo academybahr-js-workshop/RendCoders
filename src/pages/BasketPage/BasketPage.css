@@ -1,0 +1,121 @@
+
+.basket-page {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 1280px;
+    margin: auto;
+    gap: 120px;
+    /* background: black; */
+}
+.main-basket{
+
+    /* border: 1px solid black; */
+    width: 100%;
+    height: 573px;
+     /* background: rgb(174, 72, 72); */
+    display: flex;
+    flex-flow: row nowrap;
+    margin-top: 40px;
+    gap: 40px;
+     box-sizing: border-box;
+
+}
+.right-basket{
+    /* border: 1px solid black; */
+    width: 879px;
+    height: 573px;
+    gap: 18px;
+     display: flex;
+    flex-direction: column;
+
+}
+.right-basket-lable{
+    font-family: samim;
+    font-size: 24px;
+    font-weight: 700;
+    font-style:bold;
+    color: #1A1A1A;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 16px;
+}
+.right-basket-products{
+   border: 1px solid #DDDDDD;
+    width: 879px;
+    height: 518px; 
+    padding: 16px;
+    gap: 24px;
+    border-radius: 16px;
+  
+}
+.left-basket{
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid rgb(182, 206, 22); */
+    width: 361px;
+    height: 570px;
+    gap: 18px;
+}
+
+.left-basket-lable{
+    padding: 16px;
+    font-family: samim;
+    font-size: 24px;
+    font-weight: 700;
+    font-style:bold;
+    color: #1A1A1A;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.left-basket-details{
+     display: flex;
+     flex-direction: column;
+    border: 1.5px solid #DDDDDD;
+    width: 361px;
+    height: 436px; 
+    padding: 16px;
+    gap: 20px;
+    border-radius: 16px;
+
+}
+
+.left-basket-details-btn{
+    width: 361px;
+    height: 49px;
+    background-color: #08182A;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0%;
+    font-family: samim;
+    align-items: center;
+    border-radius: 16px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    gap: 8px;
+    text-align: center;
+    margin-right: 15px;
+
+}
+.basket-page-slider{
+    width: 100%;
+    
+}
+.left-basket-details-input input{
+
+ width: 100%;
+    background: #FFFFFF;
+    border-radius: 40px;
+     padding-right: 16px;
+    padding-left: 16px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+    font-size: 14px; 
+    box-sizing: border-box;
+    font-family: samim;
+        color: #646464;
+
+}

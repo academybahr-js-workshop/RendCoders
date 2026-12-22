@@ -77,3 +77,16 @@
   border: solid white;
   border-width: 0 2px 2px 0;
 }
+.filter-checkboxs {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-checkbox-block.open .filter-checkboxs {
+  display: flex;
+}
+
+.show-more {
+  cursor: pointer;
+}

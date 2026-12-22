@@ -1,0 +1,12 @@
+.product-main-info {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 20px;
+}
+.related-products-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+  width: 100%;
+}

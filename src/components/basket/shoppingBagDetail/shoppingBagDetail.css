@@ -1,0 +1,57 @@
+.shopping-bag-detail{
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid blue; */
+    width: 100%px;
+    height: 100%;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 20px;
+    gap: 20px;
+}
+.shopping-bag-count{
+    /* border: 1px solid blue; */
+    font-family: samim;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #000000;
+    letter-spacing: 0%;
+    width: 328px;
+    height: 25px;
+
+}
+.shopping-bag-name{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    /* border: 1px solid blue; */
+    width: 340px;
+    height: 25px;
+     box-sizing: border-box;
+
+}
+.shopping-bag-detail-title{
+    /* border: 1px solid blue; */
+    width: 148px;
+    height: 25px;
+    font-family: samim;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #000000;
+    letter-spacing: 0%;
+}
+.shopping-bag-detail-price{
+    /* border: 1px solid blue; */
+    width: 77px;
+    height: 25px;
+     font-size: 16px;
+    font-style: bold;
+    font-family: samim;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+
+}
