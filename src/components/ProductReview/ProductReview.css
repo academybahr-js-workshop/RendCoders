@@ -1,34 +1,10 @@
-/* بخش تب‌ها */
-.product-tabs-section {
-  grid-column: span 3;
-  margin-top: 30px;
-}
-.tab-buttons-bar {
-  display: flex;
-  background: #e1dfdf;
-  margin-bottom: 5px;
-  gap: 15px;
-  border-radius: 20px;
-  text-indent: 10px;
-}
-.tab-buttons-bar h2 {
-  padding: 10px 20px;
-  border-radius: 5px 5px 0 0;
-  background: transparent;
-  margin-left: 5px;
-  /* border: 1px solid #333; */
-  cursor: pointer;
-}
-/* .tab-buttons-bar button.is-active {
-  border-bottom: 2px solid #333;
-} */
 .tab-panel {
   display: none;
   border-radius: 20px;
   padding: 30px;
-  line-height: 1.8;
+  line-height: 20px;
   border: 1px solid #ddd;
-  min-height: 200px;
+  /* min-height: 200px; */
 }
 .tab-panel.is-active {
   display: block;
@@ -43,4 +19,136 @@
 body.dark .tab-buttons-bar {
   color: #333;
   background: #888787;
+}
+.product-tabs-section {
+  margin: 40px 0;
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  direction: rtl;
+}
+
+.tab-button {
+  cursor: pointer;
+  /* gap: 40px; */
+  font-size: 20px;
+  color: #646464;
+  line-height: 50px;
+  font-weight: 400;
+  /* width: 149px; */
+}
+
+.tab-button.is-active {
+  color: #08182a;
+  border-bottom: 3px solid #08182a;
+  font-weight: 700;
+}
+
+/* بخش نظرات */
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: auto;
+}
+
+/* .review-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+} */
+
+.review-form textarea {
+  height: 120px;
+  width: 90%;
+  resize: none;
+  border-radius: 16px;
+  border: 1px solid #dddddd;
+  margin: auto;
+
+  padding: 12px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.submit-review-btn {
+  width: fit-content;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #e67e22;
+  color: white;
+  cursor: pointer;
+}
+
+.review-title {
+  width: 90%;
+  height: 49px;
+  border: 1px solid #dddddd;
+  margin: auto;
+  border-radius: 16px;
+  background: #fff;
+}
+.tab-buttons-bar {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  background: #e6e8ea;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  border-radius: 16px;
+  height: 79px;
+  padding: 0 30px;
+}
+/* دارک‌مد تب‌های محصول */
+body.dark .product-tabs-section {
+  background-color: #222;
+  border-color: #444;
+  color: #fff;
+}
+
+body.dark .tab-buttons-bar {
+  background-color: #444;
+}
+
+body.dark .tab-button {
+  color: #ccc;
+}
+
+body.dark .tab-button.is-active {
+  color: #fff;
+  border-bottom-color: #fe8b1e;
+}
+
+body.dark .tab-panel {
+  background-color: #2b2b2b;
+  border-color: #555;
+  color: #eee;
+}
+
+body.dark .tab-panel tr:nth-child(odd) {
+  background-color: #383838;
+}
+
+/* فرم ثبت نظر */
+body.dark .review-form label {
+  color: #fff;
+}
+
+body.dark .review-form textarea,
+body.dark .review-title {
+  background-color: #383838;
+  color: #fff;
+  border-color: #666;
+}
+
+body.dark .review-form textarea::placeholder {
+  color: #aaa;
+}
+
+body.dark .submit-review-btn {
+  background-color: #fe8b1e;
+  color: #fff;
 }

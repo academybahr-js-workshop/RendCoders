@@ -1,6 +1,7 @@
 import { html } from "../../package/events/index.js"
 import { injectStyle } from "../../package/inject-style/injectStyle.js"
 import {useNavigation } from "../../package/router/router.js"
+import { useState } from "../../package/state/index.js"
 import { CustomInput } from "../customInput/CustomInput.js"
 import { iconComp } from "../IconComp/iconComp.js"
 import { Logo } from "../logo/Logo.js"
@@ -9,17 +10,19 @@ import { appNavigation } from "../navigation/AppNavigation.js"
 injectStyle("./src/components/app-header/appHeader.css")
 
 export const AppHeader=()=>{  
+     const navigation= useNavigation()
 
 
+    // search
 
-    const clickHandler=()=>{
-         const menuMobileItems=document.querySelector(".responsive-btn-menu-span");
+//  let searchValue = ""
 
-         if (menuMobileItems){
-            menuMobileItems.classList.toggle("show")
-         }
-   }
+  const [searchValue, setSearchValue] = useState("");
 
+  const clickSearchHandler = (item) => {
+
+navigation(`/product?search=${encodeURIComponent(item)}`);
+};
 
 
 //    darkmood
@@ -33,8 +36,7 @@ export const AppHeader=()=>{
         const lightBasket=document.querySelector(".basket-light")
          const darkBaskettwo=document.querySelector(".basket-dark-two")
         const lightBaskettwo=document.querySelector(".basket-light-two")
-
-
+        
         if(darkmood && lightmood){
              darkmood.classList.toggle("show");
              lightmood.classList.toggle("hide");
@@ -44,7 +46,7 @@ export const AppHeader=()=>{
              lightBasket.classList.toggle("hide");
              darkBaskettwo.classList.toggle("show");
              lightBaskettwo.classList.toggle("hide");
-
+          
             console.log("darkmood==>",darkBasket )
             
         }
@@ -54,11 +56,6 @@ export const AppHeader=()=>{
             
       
     //   end darkmood
-
-       
-          
-           
-   const navigation= useNavigation()
     
     const navigationData=[
         {text:"صفحه اصلی", link:"/"},
@@ -73,7 +70,22 @@ export const AppHeader=()=>{
       <div class="holder">
         <div class="top">
             <div class="logo-header">${Logo({})}</div>
-           <div class="search-header"> ${CustomInput({containerWidth:"100%",type:"text",placeholder:"نام لباس یا برند...", rightIcon:"./src/assets/icons/search.svg",})}</div> 
+
+           <div class="search-header" > 
+           ${CustomInput({
+            containerWidth:"100%",
+            type:"text",
+            name: "header-search",
+            placeholder:"نام لباس یا برند...", 
+            rightIcon:"./src/assets/icons/search.svg", 
+            onRightIconClick:()=>clickSearchHandler(searchValue), 
+            onInput: (value) => {
+            setSearchValue(value);
+               }
+                
+              })}</div> 
+
+
             <button class="dark-mood-btn" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood2.png" /></button>
             <button class="dark-mood-btn2" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood1.png" /></button>
            <button class="login-btn" onclick=${()=>navigation("/auth/login")}> ورود /ثبت نام</button>

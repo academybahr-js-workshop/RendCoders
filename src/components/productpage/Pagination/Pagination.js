@@ -22,7 +22,7 @@ export const Pagination = (currentPage, totalPages, onPageChange) => {
           }
         }}
       >
-        <img src="/src/assets/icons/arrow-right.svg" />
+        <img src="./src/assets/icons/arrow-right.svg" />
       </button>
       ${Array.from({ length: visiblePageCount }, (_, index) => {
         const pageNumber = startPage + index;
@@ -48,7 +48,7 @@ export const Pagination = (currentPage, totalPages, onPageChange) => {
           }
         }}
       >
-        <img src="/src/assets/icons/arrow-left.svg" />
+        <img src="./src/assets/icons/arrow-left.svg" />
       </button>
     </div>
   `;

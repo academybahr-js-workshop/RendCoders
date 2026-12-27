@@ -6,6 +6,17 @@ import { AppSlider, AppSliderItem } from "../../../package/slider/AppSlider.js"
 injectStyle("./src/components/landing/landingBanerSlider/landingBanerSlider.css")
 
 export const landingBanerSlider= ()=>{
+   
+// var position=0
+
+// const clickMoveHandler=(sliderNumber)=>{
+
+// const slider=document.querySelector(".landing-larg-slider");
+// if (!slider) return
+// const position= -100 * sliderNumber
+// slider.style.transform = "translateX(${position}%)"
+// }
+   
 
     const largSliderData=[
 
@@ -38,9 +49,12 @@ return(`
        viewGap: 0,
        moveNumber: 100,
        itemLength: 4,
-       posChar: "%"     
+       posChar: "%" ,
+       DotsClass: "landing-larg-slider-dots", 
+       activeDots:true 
     })}
 
+    
     </div>
 
     `)

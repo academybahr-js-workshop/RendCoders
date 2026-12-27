@@ -11,6 +11,7 @@ import {
   ProductReview,
   ProductCardjson,
   RelatedProductsSlider,
+  RecommendedProductsSlider,
 } from "../../components/index.js";
 // import { ProductCardjson } from "../../components/index.js";
 import { html } from "../../package/events/index.js";
@@ -27,9 +28,22 @@ export function ProductDetail(productId) {
 
   currentProduct = ProductCardjson.find((x) => x.id === parseInt(productId));
   console.log(currentProduct.picture);
+
   const related = ProductCardjson.filter(
-    (el) => el.productType === currentProduct.productType,
+    (el) =>
+      el.productType === currentProduct.productType &&
+      el.category === currentProduct.category &&
+      el.id !== currentProduct.id,
   );
+  const recommended = ProductCardjson.filter(
+    (el) =>
+      el.productType !== currentProduct.productType &&
+      el.category === currentProduct.category &&
+      el.id !== currentProduct.id,
+  );
+  // const related = ProductCardjson.filter(
+  //   (el) => el.productType === currentProduct.productType,
+  // );
   return MainPagesLayout({
     children: html`
       <main class="product-detail">
@@ -43,6 +57,11 @@ export function ProductDetail(productId) {
           <span>مشاهده بیشتر</span>
         </div>
         ${RelatedProductsSlider(related)}
+        <div class="recommended-products-title">
+          <h2>محصولات پیشنهادی</h2>
+          <span>مشاهده بیشتر</span>
+        </div>
+        ${RecommendedProductsSlider(recommended)}
       </main>
     `,
   });

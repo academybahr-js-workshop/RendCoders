@@ -10,9 +10,9 @@ const store = {
     },
     {
       id: 2,
-      userName: "yas",
-      emailOrPhoneNumber: "yas@gmail.com",
-      password: "yas1399",
+      userName: "yasi",
+      emailOrPhoneNumber: "yasi@gmail.com",
+      password: "yasi1399",
     },
     {
       id: 3,

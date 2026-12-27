@@ -6,7 +6,7 @@ import { iconComp } from "../index.js"
 
 injectStyle("./src/components/customInput/customInput.css")
 
-export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,leftIcon,rightIcon}) =>{
+export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,leftIcon,rightIcon,onRightIconClick}) =>{
    const [inputPasswordType,setInputPasswordType]=useState("password")
    const[showPasswordFlag,setShowPasswordFlag]=useState(false)
    const[inputValue,setInputValue]=useState(value)
@@ -53,7 +53,9 @@ export const CustomInput = ({containerWidth,type,placeholder,onInput,name,value,
                   iconComp({
                      src:rightIcon, 
                      size:20,
-                     onClick:()=>{}
+                     onClick:()=>{
+                         console.log("آیکون کلیک شد");
+                        onRightIconClick?.()},
                      }) : ""}
             </div> 
             `)

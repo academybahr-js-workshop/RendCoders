@@ -21,7 +21,9 @@ export const creatProductCard = (item) => {
         <img class="product-card-img" src="${item.picture}" />
       </div>
       <h3 class="product-info-h3">${item.title}</h3>
-      <p class="product-info-p">${item.price}</p>
+      <p class="product-info-p">
+        ${Number(item.price).toLocaleString("fa-IR")} تومان
+      </p>
     </div>
   `;
 };

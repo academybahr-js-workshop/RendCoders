@@ -45,20 +45,16 @@ export const getProductByFiltering = (filterParams) => {
   );
 
   let filteredProducts = [...products];
-
+ 
   if (filterParams.search && filterParams.search.trim() !== "") {
     const searchFilter = filterParams.search.toLowerCase().trim();
 
-    console.log("متن جستجو:", searchFilter);
-    console.log("عنوان اولین محصول:", filteredProducts[0]?.title);
+    
 
     filteredProducts = filteredProducts.filter((product) =>
       product.title.toLowerCase().includes(searchFilter),
     );
-    console.log(
-      "نتایج جستجو:",
-      filteredProducts.map((p) => p.title),
-    );
+    
   }
 
   if (filterParams.category?.length > 0) {
@@ -85,8 +81,7 @@ export const getProductByFiltering = (filterParams) => {
   // }
 
   if (filterParams.price) {
-    console.log("قبل از فیلتر:", filteredProducts.length);
-
+    
     filteredProducts = filteredProducts.filter(
       (product) => Number(product.price) <= Number(filterParams.price),
     );

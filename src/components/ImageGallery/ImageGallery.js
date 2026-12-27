@@ -21,8 +21,18 @@ export function ImageGallery(images = []) {
   setTimeout(() => {
     const holder = document.querySelector(".main-pic-holder");
     const image = document.querySelector("#product-main-image-view");
-
+    const smallImages = document.querySelectorAll(".pic-items");
     if (!holder || !image) return;
+
+    smallImages.forEach((smallImage) => {
+      smallImage.addEventListener("click", () => {
+        const clickedImage = smallImage.querySelector("img");
+
+        image.src = clickedImage.src;
+      });
+    });
+
+    // if (!holder || !image) return;
 
     let originalRect;
 
@@ -44,6 +54,11 @@ export function ImageGallery(images = []) {
 
       image.style.transformOrigin = `${x}% ${y}%`;
       image.style.transform = "scale(4)";
+    });
+    holder.addEventListener("mouseleave", () => {
+      image.style.transform = "scale(1)";
+      image.style.transformOrigin = "center center";
+      originalRect = null;
     });
   }, 100);
 

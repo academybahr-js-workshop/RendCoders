@@ -7,23 +7,25 @@
 
 .product-page-side-right-filter {
   order: 1;
-  width: 250px;
+  /* width: 302px; */
   flex-shrink: 0;
+  height: 1189px;
 }
 
 .product-page-side-left-cards {
   order: 2;
   flex: 1;
   min-width: 0;
-}
-.product-page-side-left-cards {
-  order: 2;
-  flex: 1;
-  min-width: 0;
-
+  width: 954px;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   gap: 20px;
   align-items: flex-start;
+}
+.product-page {
+  background-color: #f8f8f8;
+}
+body.dark .product-page {
+  background: #777777;
 }

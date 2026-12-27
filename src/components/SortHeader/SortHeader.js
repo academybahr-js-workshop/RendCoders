@@ -9,7 +9,7 @@ export function SortHeader({ onSearch, searchValue, onSort }) {
     <div class="sort-header-container">
       <div id="sort-header-search">
         ${CustomInput({
-          containerWidth: "250px",
+          containerWidth: "302px",
           type: "search",
           placeholder: "جستجو کنید",
           name: "product-search",

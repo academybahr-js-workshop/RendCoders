@@ -34,7 +34,7 @@ const productPage = () => {
     getProductByFiltering(searchParamsState),
   );
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 10;
+  const itemsPerPage = 12;
 
   const totalPages = Math.ceil(products.length / itemsPerPage);
   const startIndex = (currentPage - 1) * itemsPerPage;
@@ -60,7 +60,6 @@ const productPage = () => {
     { id: 2, text: "M", value: "M" },
     { id: 3, text: "L", value: "L" },
     { id: 4, text: "XL", value: "XL" },
-    { id: 5, text: "2XL", value: "2XL" },
   ];
 
   const updateParamsHelper = (dynamicKey, dynamicValue) => {
@@ -86,7 +85,6 @@ const productPage = () => {
 
     setProducts(filterResult);
   };
-  
 
   const searchInputHandler = (value) => {
     const newState = {
@@ -101,7 +99,7 @@ const productPage = () => {
     const filterResult = getProductByFiltering(newState);
     setProducts(filterResult);
   };
-  
+
   const sortHandler = (sortType) => {
     const sortedProducts = [...products];
 
@@ -123,6 +121,7 @@ const productPage = () => {
         ${SortHeader({
           searchValue: searchParamsState.search || "",
           onSearch: searchInputHandler,
+          onSort: sortHandler,
         })}
         <div class="product-content">
           <div class="product-page-side-right-filter">
@@ -167,12 +166,12 @@ const productPage = () => {
 
               const filterResult = getProductByFiltering(newState);
               setProducts(filterResult);
-              
             })}
           </div>
 
           <div class="product-page-side-left-cards">
-            ${currentProducts.map((item) => {
+            ${currentProducts
+              .map((item) => {
                 return `
                              
                  ${creatProductCard(item)}                            
@@ -216,66 +215,60 @@ export default productPage;
 
 // })
 
-
-
-
 // const searchInputHandler = (value) => {
-  //   const newState = {
-  //     ...searchParamsState,
-  //     search: value,
-  //   };
+//   const newState = {
+//     ...searchParamsState,
+//     search: value,
+//   };
 
-  //   setSearchParamsState(newState);
+//   setSearchParamsState(newState);
 
-  //   const filterResult = getProductByFiltering(newState);
+//   const filterResult = getProductByFiltering(newState);
 
-  //   setProducts(filterResult);
-  // };
+//   setProducts(filterResult);
+// };
 
-  // const checkClickHandler = (selectedCategories) => {
-  //   updateParamsHelper("category", selectedCategories);
+// const checkClickHandler = (selectedCategories) => {
+//   updateParamsHelper("category", selectedCategories);
 
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     category: selectedCategories,
-  //   });
+//   const filterResult = getProductByFiltering({
+//     ...searchParamsState,
+//     category: selectedCategories,
+//   });
 
-  //   setProducts(filterResult);
-  // };
+//   setProducts(filterResult);
+// };
 
-  // const checkClickHandler = (value) => {
-  //   updateParamsHelper("category", value.value);
+// const checkClickHandler = (value) => {
+//   updateParamsHelper("category", value.value);
 
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     category: value.value,
-  //   });
-  //   setProducts(filterResult);
-  // };
-  // const searchInputHandler = (value) => {
-  //   updateParamsHelper("search", value);
+//   const filterResult = getProductByFiltering({
+//     ...searchParamsState,
+//     category: value.value,
+//   });
+//   setProducts(filterResult);
+// };
+// const searchInputHandler = (value) => {
+//   updateParamsHelper("search", value);
 
-  //   const filterResult = getProductByFiltering({
-  //     ...searchParamsState,
-  //     search: value,
-  //   });
-  //   setProducts(filterResult);
-  // };
+//   const filterResult = getProductByFiltering({
+//     ...searchParamsState,
+//     search: value,
+//   });
+//   setProducts(filterResult);
+// };
 
-  // console.log("searchParamsState=>", searchParamsState);
+// console.log("searchParamsState=>", searchParamsState);
 
+// const checkClickHandler = (filterName, selectedItems) => {
+//   const newState = {
+//     ...searchParamsState,
+//     [filterName]: selectedItems,
+//   };
 
+//   setSearchParamsState(newState);
 
+//   const filterResult = getProductByFiltering(newState);
 
-  // const checkClickHandler = (filterName, selectedItems) => {
-  //   const newState = {
-  //     ...searchParamsState,
-  //     [filterName]: selectedItems,
-  //   };
-
-  //   setSearchParamsState(newState);
-
-  //   const filterResult = getProductByFiltering(newState);
-
-  //   setProducts(filterResult);
-  // };
+//   setProducts(filterResult);
+// };

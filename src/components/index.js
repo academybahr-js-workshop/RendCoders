@@ -32,10 +32,9 @@ import { ProductBasicInfo } from "./ProductBasicInfo/ProductBasicInfo.js";
 import { ProductReview } from "./ProductReview/ProductReview.js";
 import { ProductCardjson } from "./Database/ProductCardjson.js";
 import { RelatedProductsSlider } from "./RelatedProductsSlider/RelatedProductsSlider.js";
-import { shoppingBagCard} from "./basket/shoppingBagCard/shoppingBagCard.js";
+import { shoppingBagCard } from "./basket/shoppingBagCard/shoppingBagCard.js";
 import { shoppingBagDetail } from "./basket/shoppingBagDetail/shoppingBagDetail.js";
-
-
+import { RecommendedProductsSlider } from "./RecommendedProductsSlider/RecommendedProductsSlider.js";
 export {
   AppHeader,
   CustomInput,
@@ -73,5 +72,5 @@ export {
   RelatedProductsSlider,
   shoppingBagCard,
   shoppingBagDetail,
-  
+  RecommendedProductsSlider,
 };

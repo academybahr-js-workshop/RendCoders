@@ -32,12 +32,12 @@ return(html`
 
                     <div class="shopping-bag-about-product-size">
                     <img class="shopping-bag-about-product-img" src="./src/assets/icons/size.png"/>
-                    <span>سایز محصول</span>
+                    <span>${item.size}</span>
                     </div>
 
                     <div class="shopping-bag-about-product-color">
                     <img class="shopping-bag-about-product-img" src="./src/assets/icons/colorpalet.png" />
-                    <span>رنگ محصول</span>
+                    <span>${item.color}</span>
                     </div>
 
                     <div class="shopping-bag-about-product-send">
@@ -51,7 +51,7 @@ return(html`
 
                   <div class="shopping-bag-about-buttons">
                   <img class="shopping-bag-about-btn-mines-img" src="./src/assets/icons/mines.png" /> 
-                  <span class="shopping-bag-about-count"> 1</span>
+                  <span class="shopping-bag-about-count"> ${item.count || 1} </span>
                   <img class="shopping-bag-about-btn-plus-img" src="./src/assets/icons/plus.png" /> 
                   </div>
                   <div class="shopping-bag-about-price">${item.price}</div>

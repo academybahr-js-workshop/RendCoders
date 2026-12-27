@@ -13,7 +13,7 @@
   height: 40px;
   border: 1px solid #ddd;
   border-radius: 50px;
-  background-color: #e5e5e5;
+  background-color: #ffffff;
   color: #333;
   font-size: 15px;
   cursor: pointer;
@@ -29,12 +29,30 @@
 }
 
 .pagination button.active {
-  background-color: #222;
+  background-color: #fe8b1e;
   color: #fff;
-  border-color: #222;
+  /* border-color: #222; */
 }
 .pagination button img {
   width: 20px;
   height: 20px;
   object-fit: contain;
+}
+/* Dark Mode - Pagination */
+
+body.dark .pagination button {
+  background-color: #333;
+  color: #fff;
+  border-color: #555;
+}
+
+body.dark .pagination button:hover {
+  background-color: #555;
+  border-color: #888;
+}
+
+body.dark .pagination button.active {
+  background-color: #fe8b1e;
+  color: #fff;
+  border-color: #fe8b1e;
 }

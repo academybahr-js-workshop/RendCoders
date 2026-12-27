@@ -130,6 +130,7 @@
 
 
 /* قیمت  */
+
 .shopping-bag-about-bottom{
     display: flex;
     justify-content: space-between; 
@@ -155,6 +156,10 @@
 
 
 }
+
+.dark .shopping-bag-about-buttons span{
+   color: #fff;
+}
 .shopping-bag-about-buttons span{
     width: 6px;
     height:25px ;
@@ -164,6 +169,10 @@
     /* line-height: 100%; */
     letter-spacing: 0%;
     color: #000000;
+}
+
+.dark .shopping-bag-about-price{
+   color: #fff;
 }
 .shopping-bag-about-price{
     width: 78px;

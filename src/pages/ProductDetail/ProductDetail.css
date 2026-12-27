@@ -9,4 +9,23 @@
   align-items: center;
   direction: rtl;
   width: 100%;
+  height: 37px;
+  margin-bottom: 40px;
+  margin-top: 120px;
+}
+.product-detail {
+  background: #f8f8f8;
+}
+.recommended-products-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+  width: 100%;
+  height: 37px;
+  margin-bottom: 40px;
+  margin-top: 120px;
+}
+body.dark .product-detail {
+  background: #787878;
 }

@@ -1,5 +1,5 @@
 .filter-block {
-  width: 280px;
+  width: 302px;
   border: 1px solid #e5e5e5;
   border-radius: 8px;
   background-color: #fff;
@@ -8,11 +8,29 @@
   margin-bottom: 12px;
   accent-color: #f59e0b;
   cursor: pointer;
+  height: 141px;
+  font-family: "Samim", sans-serif;
 }
 
 .filter-block h3 {
   margin: 0 0 15px;
-  font-size: 14px;
+  font-size: 20px;
   font-weight: 700;
-  color: #333;
+  color: #1a1a1a;
+}
+
+/* Dark Mode - Filter Block */
+
+body.dark .filter-block {
+  background-color: #333;
+  border-color: #555;
+  color: #fff;
+}
+
+body.dark .filter-block h3 {
+  color: #fff;
+}
+@font-face {
+  font-family: "Samim";
+  src: url("/src/assets/fonts/samim-FD.ttf");
 }

@@ -5,8 +5,9 @@ export function RelatedProductsSlider(related) {
   const sliderItems = related
     .map((item) =>
       AppSliderItem({
-        cardWidth: "250px",
+        cardWidth: "302px",
         children: creatProductCard(item),
+        // gap: "24px",
       }),
     )
     .join("");
