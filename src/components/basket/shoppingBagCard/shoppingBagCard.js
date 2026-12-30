@@ -1,4 +1,5 @@
 import { html } from "../../../package/events/index.js"
+import { useTranslations } from "../../../package/i18n/index.js";
 import { injectStyle } from "../../../package/inject-style/injectStyle.js"
 
 
@@ -6,6 +7,9 @@ injectStyle("./src/components/basket/shoppingBagCard/shoppingBagCard.css")
 
 export const shoppingBagCard=(item,deleteItem)=>{
 
+// translate
+const translateDetailColors = useTranslations("detailPage.color");
+// 
   const clickHandler=()=>{
 
    deleteItem?.(item) 
@@ -37,7 +41,7 @@ return(html`
 
                     <div class="shopping-bag-about-product-color">
                     <img class="shopping-bag-about-product-img" src="./src/assets/icons/colorpalet.png" />
-                    <span>${item.color}</span>
+                    <span>${translateDetailColors(item.color)}</span>
                     </div>
 
                     <div class="shopping-bag-about-product-send">

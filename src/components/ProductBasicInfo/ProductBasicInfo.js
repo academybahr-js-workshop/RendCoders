@@ -48,11 +48,11 @@ export function ProductBasicInfo(props = {}) {
   };
 
   const sizes = ["S", "M", "L", "XL"];
-  const colors = [
-    translateDetailColors("blue"),
-    translateDetailColors("black"),
-    translateDetailColors("darkBlue"),
-    translateDetailColors("green")
+ const colors = [
+    { key: "blue", title: translateDetailColors("blue") },
+    { key: "black", title: translateDetailColors("black") },
+    { key: "darkBlue", title: translateDetailColors("darkBlue") },
+    { key: "green", title: translateDetailColors("green") }
 ];
   const sizeClickHandler = (event, element) => {
     if (element.classList.contains("unavailable")) return;
@@ -105,18 +105,17 @@ export function ProductBasicInfo(props = {}) {
 
             <label>${translateDetailColors("lablecolors")}</label>
             <ul class="product-color">
-               ${colors
-                 .map((element) => {
-                   const isAvailable = props.color.includes(element);
+               ${colors.map((element) => {
+                   const isAvailable = props.color.includes(element.key);
                    const className = isAvailable ? "available" : "unavailable";
 
                    return html`
                      <li
                        class="${className}"
-                       data-color="${element}"
+                       data-color="${element.key}"
                        onclick=${colorClickHandler}
                      >
-                       ${element}
+                       ${element.title}
                      </li>
                    `;
                  })

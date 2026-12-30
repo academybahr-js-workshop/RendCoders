@@ -8,7 +8,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: ["S", "M", "L"],
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     description:
       "شومیز زنانه با طراحی شیک و ظریف، مناسب استفاده روزمره و دورهمی‌های دوستانه. دوخت تمیز و پارچه لطیف آن، ظاهری جذاب و استایلی راحت ایجاد می‌کند. به‌راحتی با شلوار جین و پارچه‌ای ست می‌شود و انتخابی مناسب برای داشتن یک استایل زیبا و کاربردی است.",
 
@@ -24,7 +24,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Koton",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     description:
       "شومیز زنانه با طراحی شیک و ظریف، مناسب استفاده روزمره و دورهمی‌های دوستانه. دوخت تمیز و پارچه لطیف آن، ظاهری جذاب و استایلی راحت ایجاد می‌کند. به‌راحتی با شلوار جین و پارچه‌ای ست می‌شود و انتخابی مناسب برای داشتن یک استایل زیبا و کاربردی است.",
 
@@ -40,7 +40,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "L",
-    color: ["مشکی", "سبز"],
+    color: ["black", "green"],
     description:
       "شومیز زنانه با طراحی شیک و ظریف، مناسب استفاده روزمره و دورهمی‌های دوستانه. دوخت تمیز و پارچه لطیف آن، ظاهری جذاب و استایلی راحت ایجاد می‌کند. به‌راحتی با شلوار جین و پارچه‌ای ست می‌شود و انتخابی مناسب برای داشتن یک استایل زیبا و کاربردی است.",
 
@@ -56,7 +56,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     description:
       "شومیز زنانه با طراحی شیک و ظریف، مناسب استفاده روزمره و دورهمی‌های دوستانه. دوخت تمیز و پارچه لطیف آن، ظاهری جذاب و استایلی راحت ایجاد می‌کند. به‌راحتی با شلوار جین و پارچه‌ای ست می‌شود و انتخابی مناسب برای داشتن یک استایل زیبا و کاربردی است.",
 
@@ -72,7 +72,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Colin's",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شومیز",
     description:
@@ -87,7 +87,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شومیز",
     description:
@@ -102,7 +102,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -117,7 +117,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Koton",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -132,7 +132,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -147,7 +147,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -162,7 +162,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Colin's",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -177,7 +177,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -192,7 +192,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -207,7 +207,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Mavi",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -222,7 +222,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Koton",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -237,7 +237,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Defacto",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -252,7 +252,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Colin's",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -267,7 +267,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "mavi",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -282,7 +282,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Koton",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "کلاه",
     description:
@@ -297,7 +297,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -312,7 +312,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -327,7 +327,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -342,7 +342,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Colin's",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -357,7 +357,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Koton",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+   color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -372,7 +372,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Defacto",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+  color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -387,7 +387,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -402,7 +402,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -417,7 +417,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -432,7 +432,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -447,7 +447,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Mavi",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+    color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -462,7 +462,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -477,7 +477,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -492,7 +492,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -507,7 +507,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -522,7 +522,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -537,7 +537,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -552,7 +552,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -567,7 +567,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -582,7 +582,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "هودی",
     description:
@@ -597,7 +597,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -612,7 +612,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -627,7 +627,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -642,7 +642,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -657,7 +657,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -672,7 +672,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -687,7 +687,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -702,7 +702,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -717,7 +717,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -732,7 +732,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -747,7 +747,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "پیراهن",
     description:
@@ -762,7 +762,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شلوار",
     description:
@@ -777,7 +777,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شلوار",
     description:
@@ -792,7 +792,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شلوار",
     description:
@@ -807,7 +807,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "شلوار",
     description:
@@ -822,7 +822,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -838,7 +838,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -854,7 +854,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -870,7 +870,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -887,7 +887,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -903,7 +903,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "شلوار",
@@ -919,7 +919,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "پیراهن",
@@ -935,7 +935,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "پیراهن",
@@ -951,7 +951,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "پیراهن",
@@ -967,7 +967,7 @@ export const ProductCardjson = [
     category: "زنانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "پیراهن",
@@ -983,7 +983,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -999,7 +999,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1015,7 +1015,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1031,7 +1031,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1047,7 +1047,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1063,7 +1063,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1079,7 +1079,7 @@ export const ProductCardjson = [
     category: "مردانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "کاپشن",
@@ -1095,7 +1095,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1111,7 +1111,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1127,7 +1127,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1143,7 +1143,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1159,7 +1159,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1175,7 +1175,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1191,7 +1191,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1207,7 +1207,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1223,7 +1223,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1239,7 +1239,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1255,7 +1255,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1272,7 +1272,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1288,7 +1288,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1304,7 +1304,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
     code: "14363",
     productType: "تیشرت",
     description:
@@ -1319,7 +1319,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1335,7 +1335,7 @@ export const ProductCardjson = [
     category: "پسرانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1351,7 +1351,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1367,7 +1367,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1383,7 +1383,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1399,7 +1399,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1415,7 +1415,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1431,7 +1431,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1447,7 +1447,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1464,7 +1464,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1480,7 +1480,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1496,7 +1496,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "تیشرت",
@@ -1512,7 +1512,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1528,7 +1528,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1545,7 +1545,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "XL",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1561,7 +1561,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "S",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1577,7 +1577,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "M",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
@@ -1593,7 +1593,7 @@ export const ProductCardjson = [
     category: "دخترانه",
     brand: "Lc Waikiki",
     size: "L",
-    color: ["آبی آسمانی", "سورمه ای"],
+     color: ["blue", "black"],
 
     code: "14363",
     productType: "هودی",
