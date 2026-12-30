@@ -12,17 +12,21 @@ import {
   ProductCardjson,
   RelatedProductsSlider,
   RecommendedProductsSlider,
+  landingTitle,
 } from "../../components/index.js";
 // import { ProductCardjson } from "../../components/index.js";
 import { html } from "../../package/events/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { useSearchParams } from "../../package/router/router.js";
+import { useTranslations } from "../../package/i18n/index.js";
 
 injectStyle("./src/pages/ProductDetail/ProductDetail.css");
 
 let currentProduct = null;
 
 export function ProductDetail(productId) {
+
+
   const searchParams = useSearchParams();
   productId = searchParams.get("productId");
 
@@ -44,25 +48,39 @@ export function ProductDetail(productId) {
   // const related = ProductCardjson.filter(
   //   (el) => el.productType === currentProduct.productType,
   // );
-  return MainPagesLayout({
+
+
+  // translate
+
+    const translateDetailSlider=useTranslations("detailPage.minisliders")   
+
+
+    return MainPagesLayout({
     children: html`
       <main class="product-detail">
         <div class="product-main-info">
           ${ImageGallery([currentProduct.picture])}
           ${ProductBasicInfo(currentProduct)}
         </div>
+        
         ${ProductReview(currentProduct)}
-        <div class="related-products-title">
-          <h2>محصولات مشابه</h2>
-          <span>مشاهده بیشتر</span>
-        </div>
+
+       
+      
+         ${landingTitle({rightTitle:translateDetailSlider("titleOne"),leftTitle:translateDetailSlider("showMore")})}
         ${RelatedProductsSlider(related)}
-        <div class="recommended-products-title">
-          <h2>محصولات پیشنهادی</h2>
-          <span>مشاهده بیشتر</span>
-        </div>
+
+        ${landingTitle({rightTitle:translateDetailSlider("titleTwo"),leftTitle:translateDetailSlider("showMore")})}
         ${RecommendedProductsSlider(recommended)}
       </main>
     `,
   });
 }
+  // <div class="related-products-title">
+  //         <h2>محصولات مشابه</h2>
+  //         <span>مشاهده بیشتر</span>
+  //       </div>
+    // <div class="recommended-products-title">
+          // <h2>محصولات پیشنهادی</h2>
+          // <span>مشاهده بیشتر</span>
+        // </div>

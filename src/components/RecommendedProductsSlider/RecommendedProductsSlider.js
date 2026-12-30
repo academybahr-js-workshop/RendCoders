@@ -1,11 +1,18 @@
+import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { AppSlider, AppSliderItem } from "../../package/slider/AppSlider.js";
 import { creatProductCard } from "../creatProductCard/creatProductCard.js";
 
+
+injectStyle("./src/components/RecommendedProductsSlider/RecommendedProductsSlider.css")
+
 export function RecommendedProductsSlider(recommended) {
+
+  
   const sliderItems = recommended
     .map((item) =>
       AppSliderItem({
-        cardWidth: "302px",
+       cardWidth:"320px", 
+      cardHeight:"380px",
         children: creatProductCard(item),
       }),
     )

@@ -1,11 +1,13 @@
+import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { AppSlider, AppSliderItem } from "../../package/slider/AppSlider.js";
 import { creatProductCard } from "../creatProductCard/creatProductCard.js";
-
+ injectStyle("./src/components/RelatedProductsSlider/RelatedProductsSlider.css")
 export function RelatedProductsSlider(related) {
   const sliderItems = related
     .map((item) =>
       AppSliderItem({
-        cardWidth: "302px",
+        cardWidth:"320px", 
+         cardHeight:"380px",
         children: creatProductCard(item),
         // gap: "24px",
       }),

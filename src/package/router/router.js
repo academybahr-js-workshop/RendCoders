@@ -1,4 +1,5 @@
 import { clearHandlers, initEvents } from "../events/index.js"
+import { useGetLocale } from "../i18n/index.js"
 import { resetStateData, resetStateIndex } from "../state/index.js"
 
 let initialRoutData = []
@@ -7,29 +8,38 @@ const setStartHash = () => {
     const hashState = window.location.hash
 
     if (hashState == "") {
-        window.location.hash = "#/en/"
+        window.location.hash = "#/"
     }
 }
 
 setStartHash()
 
 export const getPathName = () => {
-    let pathName = window.location.hash
+    let pathName = window.location.hash.slice(1, window.location.hash.length)
 
-    pathName = pathName.slice(4, pathName.length)
-    const isSearch = pathName.indexOf("?")
+    const validationPathNAme = useGetLocale() != "" ? true : false
+    
+    let slicedPathName = null
+    let findQuery = -1
 
-    // console.log("pathName ==>", pathName)
-
-    if (isSearch != -1) {
-        pathName = pathName.slice(0, isSearch)
+    if (validationPathNAme) {
+       slicedPathName = pathName.slice(3, window.location.hash.length)
     }
 
-    // console.log("pathName ==>", pathName)
+    if (slicedPathName) {
+        findQuery = slicedPathName.indexOf("?")
+    }else {
+        findQuery = pathName.indexOf("?")
+    }
 
-    // console.log("isSearch ==>", isSearch)
+    if (findQuery != -1 && slicedPathName) {
+        slicedPathName = slicedPathName.slice(0, findQuery)
+    }
+    else if (findQuery != -1) {
+        pathName = pathName.slice(0, findQuery)
+    }
 
-    return pathName
+    return slicedPathName ? slicedPathName : pathName
 }
 
 
@@ -37,7 +47,6 @@ export const createBrowserRouter = (routData) => {
     initialRoutData = routData
     initEvents()
     rebuildWebPages()
-    // console.log("initialRoutData ==>", initialRoutData)
 }
 
 
@@ -51,27 +60,16 @@ export const rebuildWebPages = () => {
 
     const pathName = getPathName()
 
+    console.log("pathName ==>", pathName)
+
     const rootElement = document.getElementById("root")
     rootElement.innerHTML = ""
 
     initialRoutData.forEach((rout) => {
         if (rout.path == pathName) {
             rootElement.innerHTML = rout.element()
-            // rootElement.innerHTML = renderComponent("", rout.element())
         }
     })
-}
-
-
-export const useGetLocale = () => {
-    let locale = window.location.hash
-
-    // console.log("locale ==>", locale)
-
-    locale = locale.slice(2, 4)
-
-    // console.log("locale ==>", locale)
-    return locale
 }
 
 
@@ -81,7 +79,7 @@ export const useNavigation = () => {
 
     const navigation = (routName) => {
         resetStateData()
-        window.location.hash = `#/${locale}${routName}`
+        window.location.hash = locale != "" ? `/${locale}${routName}` : `${locale}${routName}`
         rebuildWebPages()
     }
 
@@ -89,52 +87,11 @@ export const useNavigation = () => {
 }
 
 
-export const updateLocale = () => {
-
-}
-
-// export const useSearchParams = () => {
-//     const hash = window.location.hash;
-//     const queryString = hash.split("?")[1] || "";
-//     const newSearch = new URLSearchParams(queryString);
-
-//     const set = (name, value) => {
-
-//         const getParam = newSearch.get(name)
-//         if (!getParam) {
-//             // alert("!getParam")
-//             newSearch.set(name, value)
-//             history.replaceState(null, "", `${window.location.hash}?${newSearch.toString()}`)
-//         }
-//         else if (getParam != value) {
-//             // alert("getParam != value")
-//             newSearch.set(name, value)
-//             history.replaceState(null, "", `${window.location.hash}?${newSearch.toString()}`)
-//         }
-//     }
-
-//     const get = (name) => {
-//         return newSearch.get(name)
-//     }
-
-//     const getAll = (name) => {
-//         return newSearch.get(name)
-//     }
-
-//     return { set, get, getAll }
-// }
-
-
-
 export const useSearchParams = () => {
     const getCurrentParams = () => {
         const hash = window.location.hash;
         const [route, queryString = ""] = hash.split("?");
 
-        // console.log(hash.split("?"))
-
-        // console.log("queryString ==>", queryString)
-        
         return {
             route,
             params: new URLSearchParams(queryString)

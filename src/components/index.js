@@ -35,6 +35,10 @@ import { RelatedProductsSlider } from "./RelatedProductsSlider/RelatedProductsSl
 import { shoppingBagCard } from "./basket/shoppingBagCard/shoppingBagCard.js";
 import { shoppingBagDetail } from "./basket/shoppingBagDetail/shoppingBagDetail.js";
 import { RecommendedProductsSlider } from "./RecommendedProductsSlider/RecommendedProductsSlider.js";
+import { DropDown } from "./dropDown/DropDown.js";
+
+
+
 export {
   AppHeader,
   CustomInput,
@@ -73,4 +77,5 @@ export {
   shoppingBagCard,
   shoppingBagDetail,
   RecommendedProductsSlider,
+  DropDown,
 };

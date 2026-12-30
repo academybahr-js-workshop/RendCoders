@@ -5,14 +5,22 @@
 } */
 .related-products-left-btn,
 .related-products-right-btn {
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    background: transparent;
+    z-index: 100;
+}
+.related-products-left-btn:hover
+{
 
-  background: #fff;
-  border: 1px solid #ddd;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+ background-color: rgb(58, 58, 78);
+color: white;
+
+
+}
+.related-products-right-btn:hover{
+ background-color: rgb(58, 58, 78);
+color: white;
+
 }

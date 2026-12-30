@@ -1,8 +1,10 @@
 import { html } from "../../package/events/index.js"
+import { updateLocale, useGetLocale, useTranslations } from "../../package/i18n/index.js"
 import { injectStyle } from "../../package/inject-style/injectStyle.js"
-import {useNavigation } from "../../package/router/router.js"
+import { useNavigation } from "../../package/router/router.js"
 import { useState } from "../../package/state/index.js"
 import { CustomInput } from "../customInput/CustomInput.js"
+import { DropDown } from "../dropDown/DropDown.js"
 import { iconComp } from "../IconComp/iconComp.js"
 import { Logo } from "../logo/Logo.js"
 import { appNavigation } from "../navigation/AppNavigation.js"
@@ -10,8 +12,25 @@ import { appNavigation } from "../navigation/AppNavigation.js"
 injectStyle("./src/components/app-header/appHeader.css")
 
 export const AppHeader=()=>{  
+
      const navigation= useNavigation()
 
+
+ const locale = useGetLocale()
+
+
+ console.log("useGetLocale=>",locale)
+
+ 
+
+
+
+    const dropDownData = [
+        {value: "fa", text: "فارسی"},
+        {value: "en", text: "انگلیسی"}
+    ]
+
+ 
 
     // search
 
@@ -49,17 +68,18 @@ navigation(`/product?search=${encodeURIComponent(item)}`);
           
             console.log("darkmood==>",darkBasket )
             
-        }
-
-        
-        } 
-            
-      
+        }}    
     //   end darkmood
+
+
+     // translate
+     const translateSearch=useTranslations("header.input")    
+     const translateNavigation=useTranslations("header.navigation")    
+     const translateLogin=useTranslations("header.login")  
     
     const navigationData=[
-        {text:"صفحه اصلی", link:"/"},
-        {text:"محصولات",link:"/product"},
+        {text:translateNavigation("home"), link:"/"},
+        {text:translateNavigation("products"),link:"/product"},
         // {text:"مردانه",link:"/product-List"},
         // {text:"جدیدترین ها",link:"/product-List"},
         // {text:"فروش ویژه",link:"/product-List"},
@@ -69,14 +89,21 @@ navigation(`/product?search=${encodeURIComponent(item)}`);
     <div class="app-header">
       <div class="holder">
         <div class="top">
-            <div class="logo-header">${Logo({})}</div>
+            <div class="logo-header">
+            ${Logo({})}
+            ${DropDown({ data: dropDownData,
+                    value: locale != "" ? dropDownData.find((item) => item.value == locale).text : dropDownData[0].text,
+                   onClick: (item) => {updateLocale(item.value)}})}
+            
+            
+            </div>
 
            <div class="search-header" > 
            ${CustomInput({
             containerWidth:"100%",
             type:"text",
             name: "header-search",
-            placeholder:"نام لباس یا برند...", 
+            placeholder:translateSearch("placeholder"),
             rightIcon:"./src/assets/icons/search.svg", 
             onRightIconClick:()=>clickSearchHandler(searchValue), 
             onInput: (value) => {
@@ -88,7 +115,7 @@ navigation(`/product?search=${encodeURIComponent(item)}`);
 
             <button class="dark-mood-btn" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood2.png" /></button>
             <button class="dark-mood-btn2" onclick=${()=>clickDarkModeHandler()}><img src="./src/assets/icons/darkmood1.png" /></button>
-           <button class="login-btn" onclick=${()=>navigation("/auth/login")}> ورود /ثبت نام</button>
+           <button class="login-btn" onclick=${()=>navigation("/auth/login")}> ${translateLogin("loginbtn")}</button>
 
          </div>
         <div class="bottom">

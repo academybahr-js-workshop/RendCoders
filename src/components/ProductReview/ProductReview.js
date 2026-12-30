@@ -19,11 +19,15 @@
 // }
 
 import { html } from "../../package/events/index.js";
+import { useTranslations } from "../../package/i18n/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 
 injectStyle("./src/components/ProductReview/ProductReview.css");
 
 export function ProductReview(props) {
+
+   const translateDetail=useTranslations("detailPage") 
+
   const changeTab = (event, element) => {
     const selectedTab = element.dataset.tab;
 
@@ -49,11 +53,11 @@ export function ProductReview(props) {
     <div class="product-tabs-section">
       <div class="tab-buttons-bar">
         <h2 class="tab-button is-active" data-tab="0" onclick=${changeTab}>
-          توضیحات محصول
+      ${translateDetail("cardDescription")}
         </h2>
 
         <h2 class="tab-button" data-tab="1" onclick=${changeTab}>
-          نظرات کاربران
+             ${translateDetail("userReviews")}
         </h2>
       </div>
 

@@ -1,12 +1,16 @@
 import { html } from "../../package/events/index.js";
+import { useTranslations } from "../../package/i18n/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 
 injectStyle("./src/components/PriceFilter/PriceFilter.css");
 
 export const PriceFilter = (props, updateState) => {
+
+  const translateFilter=useTranslations("productPage.filterSide")
+  
   return html`
     <div class="filter-block">
-      <h3>قیمت</h3>
+      <h3>${translateFilter("lablePrice")}</h3>
 
       <label class="price-holder">
         <input

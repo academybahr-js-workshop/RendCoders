@@ -10,6 +10,7 @@ import {
   Pagination,
 } from "../../components/index.js";
 import { html } from "../../package/events/index.js";
+import { useTranslations } from "../../package/i18n/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { useSearchParams } from "../../package/router/router.js";
 import { useState } from "../../package/state/index.js";
@@ -18,6 +19,15 @@ import { getProductByFiltering } from "../../services/api/product.api.js";
 injectStyle("./src/pages/productPage/productPage.css");
 
 const productPage = () => {
+
+  // translate
+
+  
+    const translateFilter=useTranslations("productPage.filterSide")
+
+
+
+
   const searchParams = useSearchParams();
 
   const [searchParamsState, setSearchParamsState] = useState({
@@ -41,10 +51,10 @@ const productPage = () => {
   const currentProducts = products.slice(startIndex, startIndex + itemsPerPage);
 
   const checkDataCategory = [
-    { id: 1, text: "زنانه", value: "زنانه" },
-    { id: 2, text: "مردانه", value: "مردانه" },
-    { id: 3, text: "دخترانه", value: "دخترانه" },
-    { id: 4, text: "پسرانه", value: "پسرانه" },
+    { id: 1, text: translateFilter("textWoman"), value: "زنانه" },
+    { id: 2, text: translateFilter("textMan"), value: "مردانه" },
+    { id: 3, text: translateFilter("textGirl"), value: "دخترانه" },
+    { id: 4, text: translateFilter("textBoy"), value: "پسرانه" },
   ];
 
   const checkDataBrand = [
@@ -59,7 +69,7 @@ const productPage = () => {
     { id: 1, text: "S", value: "S" },
     { id: 2, text: "M", value: "M" },
     { id: 3, text: "L", value: "L" },
-    { id: 4, text: "XL", value: "XL" },
+    { id: 4, text: "XL", value:"XL"},
   ];
 
   const updateParamsHelper = (dynamicKey, dynamicValue) => {
@@ -115,6 +125,9 @@ const productPage = () => {
     setCurrentPage(1);
   };
 
+
+
+
   return MainPagesLayout({
     children: html`
       <div class="product-page">
@@ -126,7 +139,7 @@ const productPage = () => {
         <div class="product-content">
           <div class="product-page-side-right-filter">
             ${checkBox({
-              label: "دسته بندی",
+              label: translateFilter("LabelCategory"),
               checkData: checkDataCategory,
               filter: searchParamsState.category,
 
@@ -135,7 +148,7 @@ const productPage = () => {
               },
             })}
             ${checkBox({
-              label: "برند",
+              label: translateFilter("LabelBrand"),
               checkData: checkDataBrand,
               filter: searchParamsState.brand,
               onClick: (item) => {
@@ -144,7 +157,7 @@ const productPage = () => {
               },
             })}
             ${checkBox({
-              label: "سایز",
+              label: translateFilter("LabelSize"),
               checkData: checkDataSize,
               filter: searchParamsState.size,
               onClick: (item) => {

@@ -1,6 +1,7 @@
 // routing
 
-// import { creatBrowserRouter, useNavigation } from "./package/router/router.js";
+
+import { setInitialLocale, useGetLocale } from "./package/i18n/index.js";
 import { createBrowserRouter, useNavigation } from "./package/router/router.js";
 import {
   BasketPage,
@@ -16,6 +17,19 @@ const navigation = useNavigation();
 // navigation("/");
 
 creatDataBase();
+
+
+
+
+setInitialLocale("fa")
+
+const locale = useGetLocale()
+
+console.log("locale==>",locale)
+
+document.documentElement.dir = locale==="fa" ? "rtl" : "ltr"
+
+
 
 createBrowserRouter([
   { path: "/", element: () => LandingPage({ text: "landing page..." }) },

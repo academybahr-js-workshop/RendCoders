@@ -1,7 +1,18 @@
+
+.product-detail{
+
+ display: flex;
+    flex-direction: column;
+    width: 1280px;
+    margin: auto;
+    /* gap: 120px; */
+  
+}
 .product-main-info {
   display: flex;
   flex-flow: row nowrap;
   gap: 20px;
+  
 }
 .related-products-title {
   display: flex;

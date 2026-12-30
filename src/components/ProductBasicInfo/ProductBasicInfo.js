@@ -1,4 +1,5 @@
 import { html } from "../../package/events/index.js";
+import { useTranslations } from "../../package/i18n/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { useNavigation } from "../../package/router/router.js";
 import { shoppingBagCard } from "../basket/shoppingBagCard/shoppingBagCard.js";
@@ -7,6 +8,11 @@ injectStyle("./src/components/ProductBasicInfo/ProductBasicInfo.css");
 
 export function ProductBasicInfo(props = {}) {
   const navigation = useNavigation();
+// translate
+  const translateDetail=useTranslations("detailPage") 
+ const translateDetailColors=useTranslations("detailPage.color") 
+// 
+
 
   let selectedSize = null;
   let selectedColor = null;
@@ -42,8 +48,12 @@ export function ProductBasicInfo(props = {}) {
   };
 
   const sizes = ["S", "M", "L", "XL"];
-  const colors = ["آبی آسمانی", "مشکی", "سورمه ای", "سبز"];
-
+  const colors = [
+    translateDetailColors("blue"),
+    translateDetailColors("black"),
+    translateDetailColors("darkBlue"),
+    translateDetailColors("green")
+];
   const sizeClickHandler = (event, element) => {
     if (element.classList.contains("unavailable")) return;
 
@@ -73,7 +83,7 @@ export function ProductBasicInfo(props = {}) {
             <h1 class="product-title-text">${props.title}</h1>
             <p class="product-description">${props.description}</p>
 
-                <label>سایزبندی</label>
+                <label>${translateDetail("sizeCart")}</label>
       <ul class="product-size">
         ${sizes
           .map((element) => {
@@ -93,7 +103,7 @@ export function ProductBasicInfo(props = {}) {
           .join("")}
       </ul>
 
-            <label>رنگ ها</label>
+            <label>${translateDetailColors("lablecolors")}</label>
             <ul class="product-color">
                ${colors
                  .map((element) => {
@@ -113,8 +123,8 @@ export function ProductBasicInfo(props = {}) {
                  .join("")}
             </ul>
             <h2 class="product-price">  ${props.price.toLocaleString("fa-ir")} <span>تومان</span><h2/>
-            <button  type="submit" class="add-to-basket-btn" id="add-to-cart-btn"   onclick=${() => clickHandler()}>افزودن به سبد خرید</button>
-            <button  type="submit" class="add-to-basket-btn" id="add-to-cart-btn"   onclick=${() => clickHandler()}>همین حالا سفارش دهید</button>
+            <button  type="submit" class="add-to-basket-btn" id="add-to-cart-btn"   onclick=${() => clickHandler()}>${translateDetail("basketBtn")}</button>
+            <button  type="submit" class="add-to-basket-btn" id="add-to-cart-btn"   onclick=${() => clickHandler()}>${translateDetail("orderBtn")}</button>
         </div>
     `;
 }

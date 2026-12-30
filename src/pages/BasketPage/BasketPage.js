@@ -8,6 +8,7 @@ import {
   shoppingBagDetail,
 } from "../../components/index.js";
 import { html } from "../../package/events/index.js";
+import { useTranslations } from "../../package/i18n/index.js";
 import { injectStyle } from "../../package/inject-style/injectStyle.js";
 import { useSearchParams } from "../../package/router/router.js";
 
@@ -58,29 +59,33 @@ const BasketPage = () => {
     window.location.reload();
   };
 
+  // translate
+  const translateBasket=useTranslations("basket") 
+  const translateBasketSlider=useTranslations("basket.minislider")   
+
   return MainPagesLayout({
     children: html`
       <div class="basket-page">
         <div class="main-basket">
           <div class="right-basket">
-            <span class="right-basket-lable">سبد خرید شما</span>
+            <span class="right-basket-lable">${translateBasket("rightLabel")}</span>
             <div class="right-basket-products">
               ${productcard.map((item) => shoppingBagCard(item, deleteItem))}
             </div>
           </div>
 
           <div class="left-basket">
-            <span class="left-basket-lable">جزییات خرید </span>
+            <span class="left-basket-lable">${translateBasket("leftLabel")}</span>
 
             <div class="left-basket-details">
-              <div class="shopping-bag-count">${totalQuantity} محصول</div>
+              <div class="shopping-bag-count">${totalQuantity} ${translateBasket("productCount")}</div>
               <div class="left-basket-details-products">
                 ${productcard.map((item) => shoppingBagDetail(item))}
               </div>
               <div class="left-basket-details-input">
                 ${CustomInput({
                   containerWidth: "100%",
-                  placeholder: "کد تخفیف را وارد کنید",
+                  placeholder: translateBasket("placeholderOff"),
                   type: "text",
                   name: "offBasket",
                 })}
@@ -88,7 +93,7 @@ const BasketPage = () => {
               <div class="left-basket-details-factor-border"></div>
               <div class="left-basket-details-factor">
                 <div class="left-basket-details-factor-title">
-                  <span>مبلغ کل</span>
+                  <span>${translateBasket("totalPrice")}</span>
                 </div>
                 <div class="left-basket-details-factor-price">
                   ${shoppingFactor()}
@@ -99,15 +104,15 @@ const BasketPage = () => {
             ${customBtn({
               type: "submit",
               classname: "left-basket-details-btn",
-              text: "ثبت سفارش",
+              text: translateBasket("btnOrder"),
               onclick: () => {},
             })}
           </div>
         </div>
         <div class="basket-page-slider">
           ${categoriesGrid({
-            righttitle: "پرفروش ترین ها",
-            lefttitle: "مشاهده بیشتر",
+            righttitle: translateBasketSlider("title"),
+            lefttitle: translateBasketSlider("showMore"),
             sliderTitle: "شومیز",
           })}
         </div>

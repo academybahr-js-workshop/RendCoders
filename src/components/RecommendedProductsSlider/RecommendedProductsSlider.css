@@ -1,0 +1,37 @@
+.recommended-products-slider{
+
+ width: 100%;
+
+}
+.recommended-products-left-btn:hover{
+
+ background-color: rgb(58, 58, 78);
+color: white;
+
+}
+
+.recommended-products-left-btn{
+width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    background: transparent;
+    z-index: 100;
+
+}
+
+.recommended-products-right-btn:hover{
+background-color: rgb(58, 58, 78);
+color: white;
+}
+
+
+
+.recommended-products-right-btn{
+width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    background: transparent;
+    /* background-color: rgb(58, 58, 78); */
+    /* color: white; */
+    z-index: 100;
+}

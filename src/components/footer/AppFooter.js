@@ -1,4 +1,5 @@
 import { html } from "../../package/events/index.js"
+import { useTranslations } from "../../package/i18n/index.js"
 import { injectStyle } from "../../package/inject-style/injectStyle.js"
 
 injectStyle("./src/components/footer/appFooter.css")
@@ -6,44 +7,43 @@ injectStyle("./src/components/footer/appFooter.css")
 export const AppFooter=()=>{
 
 
+ const translateFooter=useTranslations("footer") 
+
 return(html`
     <div class="appFooter"> 
       <div class="appFooter-top"> 
        <div class="appFooter-top-logo">
        
-        <h3>🛍 لوگو</h3>
+        <h3>🛍 ${translateFooter("h3")}</h3>
             <p>
-                لورم ایپسوم متن ساختگی با تولید
-                سادگی نامفهوم از صنعت چاپ، و با
-                استفاده از طراحان گرافیک است.
-                چاپگرها و متون بلکه روزنامه و مجله
-                در ستون و سطر آنچنان که لازم است.
+               
+               ${translateFooter("p")}
             </p>
 
 
       </div>
         <div class="footer-top-about">
-            <h4>درباره ما و محصولات</h4>
-            <a href="#">تنوع محصولات</a>
-            <a href="#">درباره ما</a>
-            <a href="#">مقالات</a>
-            <a href="#">مقالات</a>
+            <h4> ${translateFooter("h4")}</h4>
+            <a href="#"> ${translateFooter("aOne")}</a>
+            <a href="#"> ${translateFooter("atwo")}</a>
+            <a href="#"> ${translateFooter("athree")}</a>
+            <a href="#"> ${translateFooter("afour")}</a>
         </div>
         <div class="footer-top-about">
-            <h4>درباره ما و محصولات</h4>
-            <a href="#">تنوع محصولات</a>
-            <a href="#">درباره ما</a>
-            <a href="#">مقالات</a>
-            <a href="#">مقالات</a>
+            <h4> ${translateFooter("h4")}</h4>
+            <a href="#"> ${translateFooter("aOne")}</a>
+            <a href="#">${translateFooter("atwo")} </a>
+            <a href="#">${translateFooter("athree")}</a>
+            <a href="#">${translateFooter("afour")}</a>
         </div>
            
 
         <div class="footer-top-about">
-            <h4>درباره ما و محصولات</h4>
-            <a href="#">تنوع محصولات</a>
-            <a href="#">درباره ما</a>
-            <a href="#">مقالات</a>
-            <a href="#">مقالات</a>
+             <h4> ${translateFooter("h4")}</h4>
+            <a href="#"> ${translateFooter("aOne")}</a>
+              <a href="#"> ${translateFooter("atwo")}</a>
+             <a href="#"> ${translateFooter("athree")}</a>
+             <a href="#"> ${translateFooter("afour")}</a>
         </div>
 
           <div class="footer-top-icons">
@@ -64,7 +64,7 @@ return(html`
             <a href="#">ⓟ</a>
         </div>
 
-        <p>تمامی حقوق متعلق به برند شما می‌باشد</p>
+        <p>   ${translateFooter("pBrand")}</p>
 
     </div>
 
